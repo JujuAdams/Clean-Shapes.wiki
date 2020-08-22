@@ -11,6 +11,8 @@
 |4       |`x3`|x-coordinate of the third corner |
 |5       |`y3`|y-coordinate of the third corner |
 
+*Unless you are using [batching](Functions-(Batching)), a Form shape will only draw when you call the [`.draw()`](https://github.com/JujuAdams/Form/wiki/form_line#draw) method.*
+
 &nbsp;
 
 Triangles have the following methods:
