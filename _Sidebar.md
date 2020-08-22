@@ -10,10 +10,10 @@
 
 [Rectangle](form_rectangle)
 
+[Circle](form_circle)
+
 [Triangle](form_triangle)
 
 [Polygon](form_polygon)
 
 [Polygon_strip](form_polygon_strip)
-
-[Circle](form_circle)
