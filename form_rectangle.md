@@ -9,6 +9,8 @@
 |2       |`right` |x-coordinate of the bottom-right corner|
 |3       |`bottom`|y-coordinate of the bottom-right corner|
 
+&nbsp;
+
 Rectangles have the following methods:
 
 &nbsp;
