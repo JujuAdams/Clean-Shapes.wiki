@@ -11,6 +11,8 @@
 |4       |`x3`|x-coordinate of the third corner |
 |5       |`y3`|y-coordinate of the third corner |
 
+&nbsp;
+
 Triangles have the following methods:
 
 &nbsp;
