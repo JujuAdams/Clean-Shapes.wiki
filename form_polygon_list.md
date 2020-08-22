@@ -1,0 +1,34 @@
+### `form_polygon_list(pointArray)`
+
+**Returns:** Polygon struct
+
+|Argument|Name        |Purpose                                                  |
+|--------|------------|---------------------------------------------------------|
+|0       |`pointArray`|Array of x/y coordinates that defines a list of triangles|
+
+Polygons have the following methods:
+
+&nbsp;
+
+### `.draw()`
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+&nbsp;
+
+### `.blend(color, alpha)`
+
+|Argument|Name   |Purpose                |
+|--------|-------|-----------------------|
+|0       |`color`|Color of the line      |
+|1       |`alpha`|Alpha value of the line|
+
+&nbsp;
+
+### `.blend_ext(blendArray)`
+
+|Argument|Name        |Purpose                                                          |
+|--------|------------|-----------------------------------------------------------------|
+|0       |`pointArray`|Array of color/alpha pairs corresponding to points on the polygon|
