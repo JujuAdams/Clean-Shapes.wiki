@@ -6,7 +6,7 @@
 |--------|----|-------|
 |None    |    |       |
 
-Starts a form batch. [Shapes](Functions-(Shapes)) defined inside a batch won't be drawn until [`form_batch_end()`]() is called.
+Starts a Form batch. [Shapes](Functions-(Shapes)) defined inside a batch won't be drawn until [`form_batch_end()`]() is called.
 
 &nbsp;
 
@@ -20,6 +20,4 @@ Starts a form batch. [Shapes](Functions-(Shapes)) defined inside a batch won't b
 |--------|----|-------|
 |None    |    |       |
 
-This script holds a number of macros that customise the behaviour of Form. `__form_config()` never needs to be directly called in code, but the script and the macros it contains must be present in a project for Form to work.
-
-**You should edit this script to customise Form for your own purposes.**
+Ends a Form batch, drawing the [shapes](Functions-(Shapes)) that were defined.
