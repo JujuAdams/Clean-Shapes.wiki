@@ -6,6 +6,8 @@
 |--------|------------|--------------------------------------------------------|
 |0       |`pointArray`|Array of x/y coordinate pairs for points on the polyline|
 
+*Unless you are using [batching](Functions-(Batching)), a Form shape will only draw when you call the [`.draw()`](https://github.com/JujuAdams/Form/wiki/form_line#draw) method.*
+
 &nbsp;
 
 Polylines have the following methods:
