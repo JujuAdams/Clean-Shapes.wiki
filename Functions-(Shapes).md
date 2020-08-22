@@ -11,8 +11,8 @@
 
 Lines have the following methods:
 
-### `.blend()`
-### `.blend2()`
-### `.thickness()`
-### `.cap()`
-### `.draw()`
+**`.blend()`**
+**`.blend2()`**
+**`.thickness()`**
+**`.cap()`**
+**`.draw()`**
