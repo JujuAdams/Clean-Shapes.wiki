@@ -53,4 +53,4 @@ Lines have the following methods:
 
 |Argument|Name  |Purpose                                                              |
 |--------|------|---------------------------------------------------------------------|
-|0       |`type`|Cap type, either `FORM_CAP.NONE`, `FORM_CAP.SQUARE`, `FORM_CAP.ROUND`|
+|0       |`type`|Cap type, either `FORM_CAP.NONE`, `FORM_CAP.SQUARE`, or `FORM_CAP.ROUND`|
