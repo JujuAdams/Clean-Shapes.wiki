@@ -14,5 +14,5 @@
 
 ### [Batching](Functions-(Batching))
 
-- [`form_batch_begin()`](Functions-(Batching)#form_batch_begin)
-- [`form_batch_end()`](Functions-(Batching)#form_batch_end)
+- [`form_batch_start()`](Functions-(Batching)#form_batch_start)
+- [`form_batch_draw()`](Functions-(Batching)#form_batch_draw)
