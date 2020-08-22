@@ -17,3 +17,5 @@
 [Polygon (list)](form_polygon_list)
 
 [Polygon (strip)](form_polygon_strip)
+
+[Batching](Functions-(Batching))
