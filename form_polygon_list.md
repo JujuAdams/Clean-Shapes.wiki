@@ -6,6 +6,8 @@
 |--------|------------|---------------------------------------------------------|
 |0       |`pointArray`|Array of x/y coordinates that defines a list of triangles|
 
+&nbsp;
+
 Polygons have the following methods:
 
 &nbsp;
