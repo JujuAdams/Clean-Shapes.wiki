@@ -9,9 +9,9 @@
 |2       |`x2`|End x-coordinate  |
 |3       |`y2`|End y-coordinate  |
 
-Lines have the following methods:
-
 &nbsp;
+
+Lines have the following methods:
 
 ### `.draw()`
 
