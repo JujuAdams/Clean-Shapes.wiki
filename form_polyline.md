@@ -6,6 +6,8 @@
 |--------|------------|--------------------------------------------------------|
 |0       |`pointArray`|Array of x/y coordinate pairs for points on the polyline|
 
+&nbsp;
+
 Polylines have the following methods:
 
 &nbsp;
