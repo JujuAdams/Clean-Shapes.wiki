@@ -6,6 +6,8 @@
 |--------|------------|----------------------------------------------------------|
 |0       |`pointArray`|Array of x/y coordinates that defines a strip of triangles|
 
+*Unless you are using [batching](Functions-(Batching)), a Form shape will only draw when you call the [`.draw()`](https://github.com/JujuAdams/Form/wiki/form_line#draw) method.*
+
 &nbsp;
 
 Polygons have the following methods:
