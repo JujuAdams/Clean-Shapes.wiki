@@ -45,9 +45,9 @@ Polylines have the following methods:
 
 ### `.cap(type)`
 
-|Argument|Name  |Purpose                                                                 |
-|--------|------|------------------------------------------------------------------------|
-|0       |`type`|Cap type, either `FORM_CAP.NONE`, `FORM_CAP.SQUARE`, or `FORM_CAP.ROUND`|
+|Argument|Name  |Purpose                                                                                 |
+|--------|------|----------------------------------------------------------------------------------------|
+|0       |`type`|Cap type, either `FORM_CAP.NONE`, `FORM_CAP.SQUARE`, `FORM_CAP.ROUND`, `FORM_CAP.CLOSED`|
 
 &nbsp;
 
