@@ -2,7 +2,7 @@
 
 - [`__form_config()`](Functions-(System)#__form_config)
 
-### [Shapes](Functions-(Shapes))
+### Shapes
 
 - [`form_line(x1, y1, x2, y2)`](Functions-(Shapes)#form_linex1-y1-x2-y2)
 - [`form_polyline(pointArray)`](Functions-(Patterns)#vinyl_randomsource-)
