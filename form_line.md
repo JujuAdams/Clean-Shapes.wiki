@@ -9,7 +9,7 @@
 |2       |`x2`|End x-coordinate  |
 |3       |`y2`|End y-coordinate  |
 
-Unless you are using [batching](Functions-(Batching)), a Form shape **will not draw unless you call the [`.draw()`]() method**.
+*Unless you are using [batching](Functions-(Batching)), a Form shape **will not draw unless you call the [`.draw()`](https://github.com/JujuAdams/Form/wiki/form_line#draw) method**.*
 
 &nbsp;
 
