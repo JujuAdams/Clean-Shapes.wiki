@@ -14,6 +14,6 @@
 
 [Triangle](form_triangle)
 
-[Polygon](form_polygon)
+[Polygon (list)](form_polygon_list)
 
-[Polygon_strip](form_polygon_strip)
+[Polygon (strip)](form_polygon_strip)
