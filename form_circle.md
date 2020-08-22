@@ -8,6 +8,8 @@
 |1       |`y`     |y-coordinate of the circle's center|
 |2       |`radius`|Radius of the circle, in pixels    |
 
+&nbsp;
+
 Circles have the following methods:
 
 &nbsp;
