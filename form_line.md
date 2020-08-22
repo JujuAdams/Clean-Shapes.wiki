@@ -43,6 +43,14 @@ Lines have the following methods:
 
 ### `.thickness(pixels)`
 
+|Argument|Name    |Purpose                |
+|--------|--------|-----------------------|
+|0       |`pixels`|Width of the line      |
+
 &nbsp;
 
 ### `.cap(type)`
+
+|Argument|Name  |Purpose                                                              |
+|--------|------|---------------------------------------------------------------------|
+|0       |`type`|Cap type, either `FORM_CAP.NONE`, `FORM_CAP.SQUARE`, `FORM_CAP.ROUND`|
