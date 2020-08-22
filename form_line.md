@@ -13,6 +13,8 @@
 
 Lines have the following methods:
 
+&nbsp;
+
 ### `.draw()`
 
 |Argument|Name|Purpose|
