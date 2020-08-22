@@ -7,10 +7,10 @@
 - [`form_line(x1, y1, x2, y2)`](form_line)
 - [`form_polyline(pointArray)`](form_polyline)
 - [`form_rectangle(x1, y1, x2, y2)`](form_rectangle)
+- [`form_circle(x, y, radius)`](form_circle)
 - [`form_triangle(x1, y1, x2, y2, x3, y3)`](form_triangle)
 - [`form_polygon(triangleArray)`](form_polygon)
 - [`form_polygon_strip(pointArray)`](form_polygon_strip)
-- [`form_circle(x, y, radius)`](form_circle)
 
 ### [Batching](Functions-(Batching))
 
