@@ -6,7 +6,7 @@
 |--------|----|-------|
 |None    |    |       |
 
-Starts a Form batch. [Shapes](Functions-(Shapes)) defined inside a batch won't be drawn until [`form_batch_end()`]() is called.
+Starts a Form batch. [Shapes](Functions-(Shapes)) defined inside a batch won't be drawn until [`form_batch_end()`](Functions-(Batching)#form_batch_end) is called.
 
 &nbsp;
 
