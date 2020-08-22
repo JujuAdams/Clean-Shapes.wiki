@@ -20,4 +20,4 @@ Starts a Form batch. [Shapes](Functions-(Shapes)) defined inside a batch won't b
 |--------|----|-------|
 |None    |    |       |
 
-Ends a Form batch, drawing the [shapes](Functions-(Shapes)) that were defined.
+Ends a Form batch started by [`form_batch_begin()`](Functions-(Batching)#form_batch_begin), drawing the [shapes](Functions-(Shapes)) that were defined.
