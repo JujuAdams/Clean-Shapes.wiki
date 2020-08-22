@@ -29,9 +29,9 @@ Polylines have the following methods:
 
 ### `.blend_ext(blendArray)`
 
-|Argument|Name        |Purpose                                              |
-|--------|------------|-----------------------------------------------------|
-|0       |`pointArray`|Array of color/alpha pairs for points on the polyline|
+|Argument|Name        |Purpose                                                           |
+|--------|------------|------------------------------------------------------------------|
+|0       |`pointArray`|Array of color/alpha pairs corresponding to points on the polyline|
 
 &nbsp;
 
