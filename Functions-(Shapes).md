@@ -8,3 +8,11 @@
 |1       |`y1`|Start y-coordinate|
 |2       |`x2`|End x-coordinate  |
 |3       |`y2`|End y-coordinate  |
+
+Lines have the following methods:
+
+### `.blend()`
+### `.blend2()`
+### `.thickness()`
+### `.cap()`
+### `.draw()`
