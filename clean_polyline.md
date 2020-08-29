@@ -54,7 +54,7 @@ Polylines have the following methods:
 |0       |`startType`|Cap type for the start of the line, either `"none"`, `"square"`, `"round"`, or `"closed"`|
 |1       |`endType`  |Cap type for the end of the line, either `"none"`, `"square"`, `"round"`, or `"closed"`  |
 
-If either cap type is `"closed"` then the polyline with be a closed loop with no caps.
+If either cap type is `"closed"` then the polyline will be a closed loop with no caps.
 
 &nbsp;
 
