@@ -1,4 +1,4 @@
-### `form_convex(pointArray)`
+### `clean_convex(pointArray)`
 
 **Returns:** Convex polygon struct
 
