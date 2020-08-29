@@ -1,16 +1,16 @@
-### `form_polygon_strip(pointArray)`
+### `form_convex(pointArray)`
 
-**Returns:** Polygon struct
+**Returns:** Convex polygon struct
 
-|Argument|Name        |Purpose                                                   |
-|--------|------------|----------------------------------------------------------|
-|0       |`pointArray`|Array of x/y coordinates that defines a strip of triangles|
+|Argument|Name        |Purpose                                                 |
+|--------|------------|--------------------------------------------------------|
+|0       |`pointArray`|Array of x/y coordinates that defines a fan of triangles|
 
 *Unless you are using [batching](Functions-(Batching)), a Form shape will only draw when you call the [`.draw()`](https://github.com/JujuAdams/Form/wiki/form_line#draw) method.*
 
 &nbsp;
 
-Polygons have the following methods:
+Conve polygons have the following methods:
 
 &nbsp;
 
@@ -24,10 +24,10 @@ Polygons have the following methods:
 
 ### `.blend(color, alpha)`
 
-|Argument|Name   |Purpose                |
-|--------|-------|-----------------------|
-|0       |`color`|Color of the line      |
-|1       |`alpha`|Alpha value of the line|
+|Argument|Name   |Purpose                   |
+|--------|-------|--------------------------|
+|0       |`color`|Color of the polygon      |
+|1       |`alpha`|Alpha value of the polygon|
 
 &nbsp;
 
