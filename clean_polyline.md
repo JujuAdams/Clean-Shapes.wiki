@@ -2,9 +2,9 @@
 
 **Returns:** Polyline struct
 
-|Argument|Name        |Purpose                                                 |
-|--------|------------|--------------------------------------------------------|
-|0       |`pointArray`|Array of x/y coordinate pairs for points on the polyline|
+|Argument|Name        |Purpose                                                                  |
+|--------|------------|-------------------------------------------------------------------------|
+|0       |`pointArray`|Array of x/y coordinate pairs for points on the polyline, as a line strip|
 
 *Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.draw()`](clean_polyline#draw) method.*
 
