@@ -2,9 +2,9 @@
 
 **Returns:** Convex polygon struct
 
-|Argument|Name        |Purpose                                                 |
-|--------|------------|--------------------------------------------------------|
-|0       |`pointArray`|Array of x/y coordinates that defines a fan of triangles|
+|Argument|Name        |Purpose                                               |
+|--------|------------|------------------------------------------------------|
+|0       |`pointArray`|Array of x/y coordinates that defines a convex polygon|
 
 *Unless you are using [batching](Functions-(Batching)), a Form shape will only draw when you call the [`.draw()`](https://github.com/JujuAdams/Form/wiki/form_line#draw) method.*
 
