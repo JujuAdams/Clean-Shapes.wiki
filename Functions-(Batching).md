@@ -12,7 +12,7 @@ Starts a Clean Shapes batch. [Shapes](Function-Index#shapes) defined inside a ba
 
 &nbsp;
 
-### `form_batch_end()`
+### `clean_batch_end()`
 
 **Returns:** N/A (`undefined`)
 
