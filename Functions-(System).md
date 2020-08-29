@@ -1,4 +1,4 @@
-### `__vinyl_config()`
+### `__clean_config()`
 
 **Returns:** N/A (`undefined`)
 
@@ -6,6 +6,6 @@
 |--------|----|-------|
 |None    |    |       |
 
-This script holds a number of macros that customise the behaviour of Form. `__form_config()` never needs to be directly called in code, but the script and the macros it contains must be present in a project for Form to work.
+This script holds a number of macros that customise the behaviour of Clean Shapes. `__clean_config()` never needs to be directly called in code, but the script and the macros it contains must be present in a project for Form to work.
 
 **You should edit this script to customise Form for your own purposes.**
