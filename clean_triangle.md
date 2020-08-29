@@ -1,4 +1,4 @@
-### `form_triangle(x1, y1, x2, y2, x3, y3)`
+### `clean_triangle(x1, y1, x2, y2, x3, y3)`
 
 **Returns:** Triangle struct
 
@@ -11,7 +11,7 @@
 |4       |`x3`|x-coordinate of the third corner |
 |5       |`y3`|y-coordinate of the third corner |
 
-*Unless you are using [batching](Functions-(Batching)), a Form shape will only draw when you call the [`.draw()`](https://github.com/JujuAdams/Form/wiki/form_line#draw) method.*
+*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.draw()`](clean_triangle#draw) method.*
 
 &nbsp;
 
