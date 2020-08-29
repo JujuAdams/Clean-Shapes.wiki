@@ -47,6 +47,8 @@ Polylines have the following methods:
 
 &nbsp;
 
+### `.cap(type)`
+
 |Argument|Name  |Purpose                                            |
 |--------|------|---------------------------------------------------|
 |0       |`type`|Cap type, either `"none"`, `"square"`, `"round"`, or `"closed"`|
