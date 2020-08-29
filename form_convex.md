@@ -10,7 +10,7 @@
 
 &nbsp;
 
-Conve polygons have the following methods:
+Convex polygons have the following methods:
 
 &nbsp;
 
