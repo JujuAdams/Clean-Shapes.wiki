@@ -1,4 +1,4 @@
-### `form_batch_begin()`
+### `clean_batch_begin()`
 
 **Returns:** N/A (`undefined`)
 
@@ -6,7 +6,7 @@
 |--------|----|-------|
 |None    |    |       |
 
-Starts a Form batch. [Shapes](Function-Index#shapes) defined inside a batch won't be drawn until [`form_batch_end()`](Functions-(Batching)#form_batch_end) is called.
+Starts a Clean Shapes batch. [Shapes](Function-Index#shapes) defined inside a batch won't be drawn until [`form_batch_end()`](Functions-(Batching)#form_batch_end) is called.
 
 &nbsp;
 
@@ -20,4 +20,4 @@ Starts a Form batch. [Shapes](Function-Index#shapes) defined inside a batch won'
 |--------|----|-------|
 |None    |    |       |
 
-Ends a Form batch started by [`form_batch_begin()`](Functions-(Batching)#form_batch_begin), drawing the [shapes](Function-Index#shapes) that were defined.
+Ends a batch started by [`form_batch_begin()`](Functions-(Batching)#form_batch_begin), drawing the [shapes](Function-Index#shapes) that were defined.
