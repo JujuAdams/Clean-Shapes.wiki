@@ -1,4 +1,4 @@
-### `form_polyline(pointArray)`
+### `clean_polyline(pointArray)`
 
 **Returns:** Polyline struct
 
@@ -6,7 +6,7 @@
 |--------|------------|--------------------------------------------------------|
 |0       |`pointArray`|Array of x/y coordinate pairs for points on the polyline|
 
-*Unless you are using [batching](Functions-(Batching)), a Form shape will only draw when you call the [`.draw()`](https://github.com/JujuAdams/Form/wiki/form_line#draw) method.*
+*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.draw()`](clean_polyline#draw) method.*
 
 &nbsp;
 
