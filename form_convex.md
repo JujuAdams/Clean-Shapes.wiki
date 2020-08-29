@@ -6,7 +6,7 @@
 |--------|------------|------------------------------------------------------|
 |0       |`pointArray`|Array of x/y coordinates that defines a convex polygon|
 
-*Unless you are using [batching](Functions-(Batching)), a Form shape will only draw when you call the [`.draw()`](https://github.com/JujuAdams/Form/wiki/form_line#draw) method.*
+*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.draw()`](clean_convex#draw) method.*
 
 &nbsp;
 
