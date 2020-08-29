@@ -1,4 +1,4 @@
-### `clean_rectange(left, top, right,  bottom)`
+### `clean_circle(x, y, radius)`
 
 **Returns:** Circle struct
 
