@@ -33,17 +33,6 @@ Circles have the following methods:
 
 &nbsp;
 
-### `.blend2(color1, alpha1, color2, alpha2)`
-
-|Argument|Name    |Purpose                          |
-|--------|--------|---------------------------------|
-|0       |`color1`|Color at the center of the circle|
-|1       |`alpha1`|Alpha at the center of the circle|
-|2       |`color2`|Color at the edge of the circle  |
-|3       |`alpha2`|Alpha at the edge of the circle  |
-
-&nbsp;
-
 ### `.ring(thickness)`
 
 |Argument|Name       |Purpose                     |
