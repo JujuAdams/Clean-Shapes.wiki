@@ -53,8 +53,9 @@ Lines have the following methods:
 
 &nbsp;
 
-### `.cap(type)`
+### `.cap(startType, endType)`
 
-|Argument|Name  |Purpose                                            |
-|--------|------|---------------------------------------------------|
-|0       |`type`|Cap type, either `"none"`, `"square"`, or `"round"`|
+|Argument|Name       |Purpose                                                                      |
+|--------|-----------|-----------------------------------------------------------------------------|
+|0       |`startType`|Cap type for the start of the line, either `"none"`, `"square"`, or `"round"`|
+|1       |`endType`  |Cap type for the end of the line, either `"none"`, `"square"`, or `"round"`  |
