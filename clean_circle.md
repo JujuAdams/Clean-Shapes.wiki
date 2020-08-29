@@ -1,4 +1,4 @@
-### `form_rectange(left, top, right,  bottom)`
+### `clean_rectange(left, top, right,  bottom)`
 
 **Returns:** Circle struct
 
@@ -8,7 +8,7 @@
 |1       |`y`     |y-coordinate of the circle's center|
 |2       |`radius`|Radius of the circle, in pixels    |
 
-*Unless you are using [batching](Functions-(Batching)), a Form shape will only draw when you call the [`.draw()`](https://github.com/JujuAdams/Form/wiki/form_line#draw) method.*
+*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.draw()`](clean_line#draw) method.*
 
 &nbsp;
 
