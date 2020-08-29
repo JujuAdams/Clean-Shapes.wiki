@@ -47,11 +47,9 @@ Polylines have the following methods:
 
 &nbsp;
 
-### `.cap(type)`
-
-|Argument|Name  |Purpose                                                                                 |
-|--------|------|----------------------------------------------------------------------------------------|
-|0       |`type`|Cap type, either `FORM_CAP.NONE`, `FORM_CAP.SQUARE`, `FORM_CAP.ROUND`, `FORM_CAP.CLOSED`|
+|Argument|Name  |Purpose                                            |
+|--------|------|---------------------------------------------------|
+|0       |`type`|Cap type, either `"none"`, `"square"`, `"round"`, or `"closed"`|
 
 &nbsp;
 
@@ -59,4 +57,4 @@ Polylines have the following methods:
 
 |Argument|Name  |Purpose                                                                                      |
 |--------|------|---------------------------------------------------------------------------------------------|
-|0       |`type`|Join type, either `FORM_JOIN.NONE`, `FORM_JOIN.MITER`, `FORM_JOIN.BEVEL` or `FORM_JOIN.ROUND`|
+|0       |`type`|Join type, either `"none"`, `"miter"`, `"bevel"`, or `"round"`|
