@@ -1,4 +1,4 @@
-### `form_line(x1, y1, x2, y2)`
+### `clean_line(x1, y1, x2, y2)`
 
 **Returns:** Line struct
 
@@ -9,7 +9,7 @@
 |2       |`x2`|End x-coordinate  |
 |3       |`y2`|End y-coordinate  |
 
-*Unless you are using [batching](Functions-(Batching)), a Form shape will only draw when you call the [`.draw()`](https://github.com/JujuAdams/Form/wiki/form_line#draw) method.*
+*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.draw()`](clean_line#draw) method.*
 
 &nbsp;
 
@@ -55,6 +55,6 @@ Lines have the following methods:
 
 ### `.cap(type)`
 
-|Argument|Name  |Purpose                                                              |
-|--------|------|---------------------------------------------------------------------|
-|0       |`type`|Cap type, either `FORM_CAP.NONE`, `FORM_CAP.SQUARE`, or `FORM_CAP.ROUND`|
+|Argument|Name  |Purpose                                            |
+|--------|------|---------------------------------------------------|
+|0       |`type`|Cap type, either `"none"`, `"square"`, or `"round"`|
