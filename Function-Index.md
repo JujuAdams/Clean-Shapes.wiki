@@ -5,10 +5,10 @@
 ### Shapes
 
 - [`clean_line(x1, y1, x2, y2)`](clean_line)
-- [`clean_polyline(pointArray)`](clean_polyline)
 - [`clean_rectangle(left, top, right,  bottom)`](clean_rectangle)
 - [`clean_circle(x, y, radius)`](clean_circle)
 - [`clean_triangle(x1, y1, x2, y2, x3, y3)`](clean_triangle)
+- [`clean_polyline(pointArray)`](clean_polyline)
 - [`clean_convex(pointArray)`](clean_convex)
 
 ### [Batching](Functions-(Batching))
