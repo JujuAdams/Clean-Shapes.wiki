@@ -1,7 +1,7 @@
 ### [System](Functions-(System))
 
 - [`__clean_config()`](Functions-(System)#__clean_config)
-- [`clean_set_smoothness()`](Functions-(System)#clean_set_smoothnesspixels)
+- [`clean_set_smoothness(pixels)`](Functions-(System)#clean_set_smoothnesspixels)
 - [`clean_get_smoothness()`](Functions-(System)#clean_get_smoothness)
 
 ### Shapes
