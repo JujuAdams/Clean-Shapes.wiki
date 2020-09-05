@@ -48,12 +48,3 @@ Circles have the following methods:
 |0       |`thickness`|Width of the border, in pixels|
 |1       |`color`    |Color of the border           |
 |2       |`alpha`    |Alpha of the border           |
-
-&nbsp;
-
-### `.segment(startAngle, endAngle)`
-
-|Argument|Name        |Purpose                                      |
-|--------|------------|---------------------------------------------|
-|0       |`startAngle`|Start angle of the circle segment, in degrees|
-|0       |`endAngle`  |End angle of the circle segment, in degrees  |
