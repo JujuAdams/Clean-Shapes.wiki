@@ -34,17 +34,6 @@ Lines have the following methods:
 
 &nbsp;
 
-### `.blend2(color1, alpha1, color2, alpha2)`
-
-|Argument|Name    |Purpose                             |
-|--------|--------|------------------------------------|
-|0       |`color1`|Color at the start of the line      |
-|1       |`alpha1`|Alpha value at the start of the line|
-|2       |`color2`|Color at the start of the line      |
-|3       |`alpha2`|Alpha value at the start of the line|
-
-&nbsp;
-
 ### `.thickness(pixels)`
 
 |Argument|Name    |Purpose                |
