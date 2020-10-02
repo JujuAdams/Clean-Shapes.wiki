@@ -31,14 +31,6 @@ Polylines have the following methods:
 
 &nbsp;
 
-### `.blend_ext(blendArray)`
-
-|Argument|Name        |Purpose                                                           |
-|--------|------------|------------------------------------------------------------------|
-|0       |`pointArray`|Array of color/alpha pairs corresponding to points on the polyline|
-
-&nbsp;
-
 ### `.thickness(pixels)`
 
 |Argument|Name    |Purpose                |
