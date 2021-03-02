@@ -1,4 +1,4 @@
-### `clean_triangle(x1, y1, x2, y2, x3, y3)`
+### `CleanTriangle(x1, y1, x2, y2, x3, y3)`
 
 **Returns:** Triangle struct
 
@@ -11,7 +11,7 @@
 |4       |`x3`|x-coordinate of the third corner |
 |5       |`y3`|y-coordinate of the third corner |
 
-*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.draw()`](clean_triangle#draw) method.*
+*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.draw()`](CleanTriangle#Draw) method.*
 
 &nbsp;
 
@@ -19,7 +19,7 @@ Triangles have the following methods:
 
 &nbsp;
 
-### `.draw()`
+### `.Draw()`
 
 |Argument|Name|Purpose|
 |--------|----|-------|
@@ -27,7 +27,7 @@ Triangles have the following methods:
 
 &nbsp;
 
-### `.blend(color, alpha)`
+### `.Blend(color, alpha)`
 
 |Argument|Name   |Purpose                    |
 |--------|-------|---------------------------|
@@ -36,7 +36,7 @@ Triangles have the following methods:
 
 &nbsp;
 
-### `.blend3(color1, alpha1, color2, alpha2, color3, alpha3)`
+### `.Blend3(color1, alpha1, color2, alpha2, color3, alpha3)`
 
 |Argument|Name    |Purpose                   |
 |--------|--------|--------------------------|
@@ -49,7 +49,7 @@ Triangles have the following methods:
 
 &nbsp;
 
-### `.border(thickness, color, alpha)`
+### `.Border(thickness, color, alpha)`
 
 |Argument|Name       |Purpose                       |
 |--------|-----------|------------------------------|
@@ -59,7 +59,7 @@ Triangles have the following methods:
 
 &nbsp;
 
-### `.rounding(radius)`
+### `.Rounding(radius)`
 
 |Argument|Name    |Purpose                                                                                             |
 |--------|--------|----------------------------------------------------------------------------------------------------|
