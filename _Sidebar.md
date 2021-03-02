@@ -4,16 +4,16 @@
 
 -----
 
-[Line](clean_line)
+[Line](CleanLine)
 
-[Rectangle](clean_rectangle)
+[Rectangle](CleanRectangle)
 
-[Circle](clean_circle)
+[Circle](CleanCircle)
 
-[Triangle](clean_triangle)
+[Triangle](CleanTriangle)
 
-[Polyline](clean_polyline)
+[Polyline](CleanLineStrip)
 
-[Convex Polygon](clean_convex)
+[Convex Polygon](CleanConvex)
 
 [Batching](Functions-(Batching))
