@@ -1,4 +1,4 @@
-### `clean_line(x1, y1, x2, y2)`
+### `CleanLine(x1, y1, x2, y2)`
 
 **Returns:** Line struct
 
@@ -17,7 +17,7 @@ Lines have the following methods:
 
 &nbsp;
 
-### `.draw()`
+### `.Draw()`
 
 |Argument|Name|Purpose|
 |--------|----|-------|
@@ -25,7 +25,7 @@ Lines have the following methods:
 
 &nbsp;
 
-### `.blend(color, alpha)`
+### `.Blend(color, alpha)`
 
 |Argument|Name   |Purpose                |
 |--------|-------|-----------------------|
@@ -34,7 +34,7 @@ Lines have the following methods:
 
 &nbsp;
 
-### `.thickness(pixels)`
+### `.Thickness(pixels)`
 
 |Argument|Name    |Purpose                |
 |--------|--------|-----------------------|
@@ -42,7 +42,7 @@ Lines have the following methods:
 
 &nbsp;
 
-### `.cap(startType, endType)`
+### `.Cap(startType, endType)`
 
 |Argument|Name       |Purpose                                                                      |
 |--------|-----------|-----------------------------------------------------------------------------|
