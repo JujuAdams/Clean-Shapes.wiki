@@ -10,6 +10,10 @@
 
 [Circle](CleanCircle)
 
+[Capsule](CleanCapsule)
+
+[Vertical Capsule](CleanCapsuleVertical)
+
 [Triangle](CleanTriangle)
 
 [Line Strip](CleanLineStrip)
