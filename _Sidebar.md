@@ -6,17 +6,17 @@
 
 [Line](CleanLine)
 
-[Rectangle](CleanRectangle)
+[Line Strip](CleanLineStrip)
 
 [Circle](CleanCircle)
+
+[Rectangle](CleanRectangle)
 
 [Capsule](CleanCapsule)
 
 [Vertical Capsule](CleanCapsuleVertical)
 
 [Triangle](CleanTriangle)
-
-[Line Strip](CleanLineStrip)
 
 [Convex Polygon](CleanConvex)
 
