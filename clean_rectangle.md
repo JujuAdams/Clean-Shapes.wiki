@@ -9,7 +9,7 @@
 |2       |`right` |x-coordinate of the bottom-right corner|
 |3       |`bottom`|y-coordinate of the bottom-right corner|
 
-*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.Draw()`](CleanLine#Draw) method.*
+*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.Draw()`](CleanRectangle#Draw) method.*
 
 &nbsp;
 
