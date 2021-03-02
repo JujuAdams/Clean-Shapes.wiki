@@ -8,7 +8,7 @@
 |1       |`top`    |y-coordinate of the top-left corner    |
 |2       |`right`  |x-coordinate of the bottom-right corner|
 |3       |`bottom` |y-coordinate of the bottom-right corner|
-|4       |`include`|                                       |
+|4       |`include`|Set to `true` to place the rounded edge of the capsule within the given bounding box. Set to `false` to place the rounded edge outside the bounding box|
 
 *Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.Draw()`](CleanCapsuleVertical#Draw) method.*
 
