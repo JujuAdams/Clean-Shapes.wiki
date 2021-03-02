@@ -1,4 +1,4 @@
-### `clean_convex(pointArray)`
+### `CleanConvex(pointArray)`
 
 **Returns:** Convex polygon struct
 
@@ -6,7 +6,7 @@
 |--------|------------|------------------------------------------------------|
 |0       |`pointArray`|Array of x/y coordinates that defines a convex polygon|
 
-*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.draw()`](clean_convex#draw) method.*
+*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.Draw()`](CleanConvex#Draw) method.*
 
 &nbsp;
 
@@ -14,7 +14,7 @@ Convex polygons have the following methods:
 
 &nbsp;
 
-### `.draw()`
+### `.Draw()`
 
 |Argument|Name|Purpose|
 |--------|----|-------|
@@ -22,7 +22,7 @@ Convex polygons have the following methods:
 
 &nbsp;
 
-### `.blend(color, alpha)`
+### `.Blend(color, alpha)`
 
 |Argument|Name   |Purpose                   |
 |--------|-------|--------------------------|
@@ -31,7 +31,7 @@ Convex polygons have the following methods:
 
 &nbsp;
 
-### `.blend_ext(blendArray)`
+### `.BlendExt(blendArray)`
 
 |Argument|Name        |Purpose                                                          |
 |--------|------------|-----------------------------------------------------------------|
@@ -39,7 +39,7 @@ Convex polygons have the following methods:
 
 &nbsp;
 
-### `.border(thickness, color, alpha)`
+### `.Border(thickness, color, alpha)`
 
 |Argument|Name       |Purpose                       |
 |--------|-----------|------------------------------|
@@ -49,7 +49,7 @@ Convex polygons have the following methods:
 
 &nbsp;
 
-### `.rounding(radius)`
+### `.Rounding(radius)`
 
 |Argument|Name    |Purpose                                                                                             |
 |--------|--------|----------------------------------------------------------------------------------------------------|
