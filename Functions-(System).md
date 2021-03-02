@@ -1,4 +1,4 @@
-### `__clean_config()`
+### `__CleanConfig()`
 
 **Returns:** N/A (`undefined`)
 
@@ -6,7 +6,7 @@
 |--------|----|-------|
 |None    |    |       |
 
-This script holds a number of macros that customise the behaviour of Clean Shapes. `__clean_config()` never needs to be directly called in code, but the script and the macros it contains must be present in a project for Clean Shapes to work.
+This script holds a number of macros that customise the behaviour of Clean Shapes. `__CleanConfig()` never needs to be directly called in code, but the script and the macros it contains must be present in a project for Clean Shapes to work.
 
 **You should edit this script to customise Clean Shapes for your own purposes.**
 
@@ -14,7 +14,7 @@ This script holds a number of macros that customise the behaviour of Clean Shape
 
 &nbsp;
 
-### `clean_set_smoothness(pixels)`
+### `CleanSetSmoothness(pixels)`
 
 **Returns:** N/A (`undefined`)
 
@@ -26,7 +26,7 @@ This script holds a number of macros that customise the behaviour of Clean Shape
 
 &nbsp;
 
-### `clean_get_smoothness(pixels)`
+### `CleanGetSmoothness(pixels)`
 
 **Returns:** Float, the size of the antialiasing fringe (in pixels)
 
