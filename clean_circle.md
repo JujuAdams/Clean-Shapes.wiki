@@ -1,4 +1,4 @@
-### `clean_circle(x, y, radius)`
+### `CleanCircle(x, y, radius)`
 
 **Returns:** Circle struct
 
@@ -8,7 +8,7 @@
 |1       |`y`     |y-coordinate of the circle's center|
 |2       |`radius`|Radius of the circle, in pixels    |
 
-*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.draw()`](clean_line#draw) method.*
+*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.Draw()`](CleanCine#Draw) method.*
 
 &nbsp;
 
