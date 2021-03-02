@@ -11,7 +11,7 @@
 |4       |`x3`|x-coordinate of the third corner |
 |5       |`y3`|y-coordinate of the third corner |
 
-*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.draw()`](CleanTriangle#Draw) method.*
+*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.Draw()`](CleanTriangle#Draw) method.*
 
 &nbsp;
 
