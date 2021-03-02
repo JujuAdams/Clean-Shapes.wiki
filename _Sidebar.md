@@ -12,7 +12,7 @@
 
 [Triangle](CleanTriangle)
 
-[Polyline](CleanLineStrip)
+[Line Strip](CleanLineStrip)
 
 [Convex Polygon](CleanConvex)
 
