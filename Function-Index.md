@@ -7,10 +7,12 @@
 ### Shapes
 
 - [`CleanLine(x1, y1, x2, y2)`](CleanLine)
-- [`CleanRectangle(left, top, right,  bottom)`](CleanRectangle)
+- [`CleanLineStrip(pointArray)`](CleanLineStrip)
 - [`CleanCircle(x, y, radius)`](CleanCircle)
+- [`CleanRectangle(left, top, right, bottom)`](CleanRectangle)
+- [`CleanCapsule(left, top, right, bottom, include)`](CleanCapsule)
+- [`CleanCapsuleVertical(left, top, right, bottom, include)`](CleanCapsuleVertical)
 - [`CleanTriangle(x1, y1, x2, y2, x3, y3)`](CleanTriangle)
-- [`CleanPolyline(pointArray)`](CleanPolyline)
 - [`CleanConvex(pointArray)`](CleanConvex)
 
 ### [Batching](Functions-(Batching))
