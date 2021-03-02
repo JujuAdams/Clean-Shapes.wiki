@@ -9,7 +9,7 @@
 |2       |`x2`|End x-coordinate  |
 |3       |`y2`|End y-coordinate  |
 
-*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.draw()`](clean_line#draw) method.*
+*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.Draw()`](CleanLine#Draw) method.*
 
 &nbsp;
 
