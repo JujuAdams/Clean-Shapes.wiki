@@ -1,4 +1,4 @@
-### `clean_rectange(left, top, right,  bottom)`
+### `CleanRectange(left, top, right,  bottom)`
 
 **Returns:** Rectangle struct
 
@@ -9,7 +9,7 @@
 |2       |`right` |x-coordinate of the bottom-right corner|
 |3       |`bottom`|y-coordinate of the bottom-right corner|
 
-*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.draw()`](clean_line#draw) method.*
+*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.Draw()`](CleanLine#Draw) method.*
 
 &nbsp;
 
@@ -17,7 +17,7 @@ Rectangles have the following methods:
 
 &nbsp;
 
-### `.draw()`
+### `.Draw()`
 
 |Argument|Name|Purpose|
 |--------|----|-------|
@@ -25,7 +25,7 @@ Rectangles have the following methods:
 
 &nbsp;
 
-### `.blend(color, alpha)`
+### `.Blend(color, alpha)`
 
 |Argument|Name   |Purpose                     |
 |--------|-------|----------------------------|
@@ -34,7 +34,7 @@ Rectangles have the following methods:
 
 &nbsp;
 
-### `.blend4(color1, alpha1, color2, alpha2, color3, alpha3, color4, alpha4)`
+### `.Blend4(color1, alpha1, color2, alpha2, color3, alpha3, color4, alpha4)`
 
 |Argument|Name    |Purpose                         |
 |--------|--------|--------------------------------|
@@ -49,7 +49,7 @@ Rectangles have the following methods:
 
 &nbsp;
 
-### `.border(thickness, color, alpha)`
+### `.Border(thickness, color, alpha)`
 
 |Argument|Name       |Purpose                       |
 |--------|-----------|------------------------------|
@@ -59,7 +59,7 @@ Rectangles have the following methods:
 
 &nbsp;
 
-### `.rounding(radius)`
+### `.Rounding(radius)`
 
 |Argument|Name    |Purpose                                                                                             |
 |--------|--------|----------------------------------------------------------------------------------------------------|
