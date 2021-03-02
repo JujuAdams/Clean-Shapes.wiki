@@ -1,4 +1,4 @@
-### `clean_polyline(pointArray)`
+### `CleanLineStrip(pointArray)`
 
 **Returns:** Polyline struct
 
@@ -6,7 +6,7 @@
 |--------|------------|-------------------------------------------------------------------------|
 |0       |`pointArray`|Array of x/y coordinate pairs for points on the polyline, as a line strip|
 
-*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.draw()`](clean_polyline#draw) method.*
+*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.Draw()`](CleanLineStrip#Draw) method.*
 
 &nbsp;
 
@@ -14,7 +14,7 @@ Polylines have the following methods:
 
 &nbsp;
 
-### `.draw()`
+### `.Draw()`
 
 |Argument|Name|Purpose|
 |--------|----|-------|
@@ -22,7 +22,7 @@ Polylines have the following methods:
 
 &nbsp;
 
-### `.blend(color, alpha)`
+### `.Blend(color, alpha)`
 
 |Argument|Name   |Purpose                |
 |--------|-------|-----------------------|
@@ -31,7 +31,7 @@ Polylines have the following methods:
 
 &nbsp;
 
-### `.thickness(pixels)`
+### `.Thickness(pixels)`
 
 |Argument|Name    |Purpose                |
 |--------|--------|-----------------------|
@@ -39,7 +39,7 @@ Polylines have the following methods:
 
 &nbsp;
 
-### `.cap(startType, endType)`
+### `.Cap(startType, endType)`
 
 |Argument|Name       |Purpose                                                                                  |
 |--------|-----------|-----------------------------------------------------------------------------------------|
@@ -50,7 +50,7 @@ If either cap type is `"closed"` then the polyline will be a closed loop with no
 
 &nbsp;
 
-### `.join(type)`
+### `.Join(type)`
 
 |Argument|Name  |Purpose                                                                                      |
 |--------|------|---------------------------------------------------------------------------------------------|
