@@ -8,7 +8,7 @@
 |1       |`y`     |y-coordinate of the circle's center|
 |2       |`radius`|Radius of the circle, in pixels    |
 
-*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.Draw()`](CleanCine#Draw) method.*
+*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.Draw()`](CleanCircle#Draw) method.*
 
 &nbsp;
 
@@ -16,7 +16,7 @@ Circles have the following methods:
 
 &nbsp;
 
-### `.draw()`
+### `.Draw()`
 
 |Argument|Name|Purpose|
 |--------|----|-------|
@@ -24,7 +24,7 @@ Circles have the following methods:
 
 &nbsp;
 
-### `.blend(color, alpha)`
+### `.Blend(color, alpha)`
 
 |Argument|Name   |Purpose                  |
 |--------|-------|-------------------------|
@@ -33,7 +33,7 @@ Circles have the following methods:
 
 &nbsp;
 
-### `.ring(thickness)`
+### `.Ring(thickness)`
 
 |Argument|Name       |Purpose                     |
 |--------|-----------|----------------------------|
@@ -41,7 +41,7 @@ Circles have the following methods:
 
 &nbsp;
 
-### `.border(thickness, color, alpha)`
+### `.Border(thickness, color, alpha)`
 
 |Argument|Name       |Purpose                       |
 |--------|-----------|------------------------------|
