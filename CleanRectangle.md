@@ -1,4 +1,4 @@
-### `CleanRectange(left, top, right,  bottom)`
+### `CleanRectangle(left, top, right,  bottom)`
 
 **Returns:** Rectangle struct
 
