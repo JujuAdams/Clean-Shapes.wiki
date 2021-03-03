@@ -33,14 +33,6 @@ Circles have the following methods:
 
 &nbsp;
 
-### `.Ring(thickness)`
-
-|Argument|Name       |Purpose                     |
-|--------|-----------|----------------------------|
-|0       |`thickness`|Width of the ring, in pixels|
-
-&nbsp;
-
 ### `.Border(thickness, color, alpha)`
 
 |Argument|Name       |Purpose                       |
