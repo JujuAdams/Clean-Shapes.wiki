@@ -7,7 +7,7 @@
 ### Shapes
 
 - [`CleanLine(x1, y1, x2, y2)`](CleanLine)
-- [`CleanLineStrip(pointArray)`](CleanLineStrip)
+- [`CleanPolyline(pointArray)`](CleanPolyline)
 - [`CleanCircle(x, y, radius)`](CleanCircle)
 - [`CleanRectangle(left, top, right, bottom)`](CleanRectangle)
 - [`CleanCapsule(left, top, right, bottom, include)`](CleanCapsule)
