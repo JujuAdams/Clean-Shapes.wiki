@@ -6,7 +6,7 @@
 
 [Line](CleanLine)
 
-[Line Strip](CleanLineStrip)
+[Polyline](CleanPolyline)
 
 [Circle](CleanCircle)
 
