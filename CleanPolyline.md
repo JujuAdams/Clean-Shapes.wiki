@@ -1,4 +1,4 @@
-### `CleanLineStrip(pointArray)`
+### `CleanPolyline(pointArray)`
 
 **Returns:** Polyline struct
 
@@ -6,7 +6,7 @@
 |--------|------------|-------------------------------------------------------------------------|
 |0       |`pointArray`|Array of x/y coordinate pairs for points on the polyline, as a line strip|
 
-*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.Draw()`](CleanLineStrip#Draw) method.*
+*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.Draw()`](CleanPolyline#Draw) method.*
 
 &nbsp;
 
