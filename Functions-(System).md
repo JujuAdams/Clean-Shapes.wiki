@@ -28,7 +28,7 @@ This script holds a number of macros that customise the behaviour of Clean Shape
 
 ### `CleanAntialiasGet(pixels)`
 
-**Returns:** Float, the size of the antialiasing fringe (in pixels)
+**Returns:** Boolean, whether shapes are being drawn antialiased
 
 |Argument|Name|Purpose|
 |--------|----|-------|
