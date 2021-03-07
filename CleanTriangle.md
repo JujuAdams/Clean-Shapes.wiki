@@ -11,7 +11,7 @@
 |4       |`x3`|x-coordinate of the third corner |
 |5       |`y3`|y-coordinate of the third corner |
 
-**N.B.** A shape will only draw when you call the [`.Draw()`](CleanTriangle#Draw) method.
+**N.B.** A shape will only draw when you call the [`.Draw()`](CleanTriangle#Draw) method. Triangles must have their coordinate defined in a clockwise order.
 
 &nbsp;
 
