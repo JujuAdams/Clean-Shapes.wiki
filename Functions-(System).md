@@ -14,19 +14,19 @@ This script holds a number of macros that customise the behaviour of Clean Shape
 
 &nbsp;
 
-### `CleanSetSmoothness(pixels)`
+### `CleanAntialiasSet(state)`
 
 **Returns:** N/A (`undefined`)
 
-|Argument|Name    |Purpose                              |
-|--------|--------|-------------------------------------|
-|0       |`pixels`|Pixel size of the antialiasing fringe|
+|Argument|Name   |Purpose                                              |
+|--------|-------|-----------------------------------------------------|
+|0       |`state`|Whether to antialias shapes drawing with Clean Shapes|
 
 &nbsp;
 
 &nbsp;
 
-### `CleanGetSmoothness(pixels)`
+### `CleanAntialiasGet(pixels)`
 
 **Returns:** Float, the size of the antialiasing fringe (in pixels)
 
