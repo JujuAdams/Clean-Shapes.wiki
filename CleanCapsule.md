@@ -10,7 +10,7 @@
 |3       |`bottom` |y-coordinate of the bottom-right corner|
 |4       |`include`|Set to `true` to place the rounded edge of the capsule within the given bounding box. Set to `false` to place the rounded edge outside the bounding box|
 
-**N.B.** A shape will only draw when you call the [`.Draw()`](CleanPolyline#Draw) method.
+**N.B.** A shape will only draw when you call the [`.Draw()`](CleanCapsule#Draw) method.
 
 &nbsp;
 
