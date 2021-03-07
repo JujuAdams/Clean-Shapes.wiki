@@ -8,7 +8,7 @@
 |1       |`y`     |y-coordinate of the circle's center|
 |2       |`radius`|Radius of the circle, in pixels    |
 
-*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.Draw()`](CleanCircle#Draw) method.*
+**N.B.** A shape will only draw when you call the [`.Draw()`](CleanPolyline#Draw) method.
 
 &nbsp;
 
