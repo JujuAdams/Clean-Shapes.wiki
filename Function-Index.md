@@ -1,8 +1,8 @@
 ### [System](Functions-(System))
 
 - [`__CleanConfig()`](Functions-(System)#__CleanConfig)
-- [`CleanSetSmoothness(pixels)`](Functions-(System)#CleanSetSmoothnesspixels)
-- [`CleanGetSmoothness()`](Functions-(System)#CleanGetSmoothness)
+- [`CleanAntialiasSet(state)`](Functions-(System)#CleanAntialiasSetpixels)
+- [`CleanAntialiasGet()`](Functions-(System)#CleanAntialiasGet)
 
 ### Shapes
 
