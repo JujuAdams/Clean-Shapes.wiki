@@ -6,7 +6,7 @@
 |--------|------------|------------------------------------------------------|
 |0       |`pointArray`|Array of x/y coordinates that defines a convex polygon|
 
-**N.B.** A shape will only draw when you call the [`.Draw()`](CleanConvex#Draw) method.
+**N.B.** A shape will only draw when you call the [`.Draw()`](CleanConvex#Draw) method. Convex polygons must have their coordinates defined in a clockwise order.
 
 &nbsp;
 
