@@ -9,7 +9,7 @@
 |2       |`x2`|End x-coordinate  |
 |3       |`y2`|End y-coordinate  |
 
-**N.B.** A shape will only draw when you call the [`.Draw()`](CleanPolyline#Draw) method.
+**N.B.** A shape will only draw when you call the [`.Draw()`](CleanLine#Draw) method.
 
 &nbsp;
 
