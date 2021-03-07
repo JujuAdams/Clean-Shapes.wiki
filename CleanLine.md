@@ -34,6 +34,17 @@ Lines have the following methods:
 
 &nbsp;
 
+### `.Blend2(color1, alpha1, color2, alpha2)`
+
+|Argument|Nam e   |Purpose                             |
+|--------|--------|------------------------------------|
+|0       |`color1`|Color of the start of the line      |
+|1       |`alpha1`|Alpha value of the start of the line|
+|2       |`color2`|Color of the end of the line        |
+|3       |`alpha2`|Alpha value of the end of the line  |
+
+&nbsp;
+
 ### `.Thickness(pixels)`
 
 |Argument|Name    |Purpose                |
