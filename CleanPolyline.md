@@ -6,7 +6,7 @@
 |--------|------------|-------------------------------------------------------------------|
 |0       |`pointArray`|Array of x/y coordinate pairs for sequential points on the polyline|
 
-*Unless you are using [batching](Functions-(Batching)), a shape will only draw when you call the [`.Draw()`](CleanPolyline#Draw) method.*
+**N.B.** A shape will only draw when you call the [`.Draw()`](CleanPolyline#Draw) method.
 
 &nbsp;
 
