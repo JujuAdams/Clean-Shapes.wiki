@@ -1,5 +1,7 @@
 [Home](Home)
 
+[FAQ](FAQ)
+
 [Function Index](Function-Index)
 
 -----
