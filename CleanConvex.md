@@ -35,7 +35,7 @@ Convex polygons have the following methods:
 
 |Argument|Name        |Purpose                                                          |
 |--------|------------|-----------------------------------------------------------------|
-|0       |`pointArray`|Array of color/alpha pairs corresponding to points on the polygon|
+|0       |`blendArray`|Array of color/alpha pairs corresponding to points on the polygon|
 
 &nbsp;
 
