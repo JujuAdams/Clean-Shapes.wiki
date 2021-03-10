@@ -6,7 +6,7 @@
 |--------|----|-------|
 |None    |    |       |
 
-Starts a Clean Shapes batch. [Shapes](Function-Index#shapes) defined inside a batch won't be drawn until [`CleanBatchEnd()`](Functions-(Batching)#CleanBatchEnd) is called.
+Starts a Clean Shapes batch. [Shapes](Function-Index#shapes) defined inside a batch won't be drawn until [`CleanBatchEndDraw()`](Functions-(Batching)#CleanBatchEndDraw) is called.
 
 &nbsp;
 
