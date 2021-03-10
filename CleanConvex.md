@@ -37,6 +37,8 @@ Convex polygons have the following methods:
 |--------|------------|-----------------------------------------------------------------|
 |0       |`blendArray`|Array of color/alpha pairs corresponding to points on the polygon|
 
+Multi-vertex blending uses triangle-based interpolation and can look ugly with large differences in colour. Use with caution!
+
 &nbsp;
 
 ### `.Border(thickness, color, alpha)`
