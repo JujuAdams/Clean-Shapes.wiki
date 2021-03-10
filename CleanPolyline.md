@@ -31,6 +31,16 @@ Polylines have the following methods:
 
 &nbsp;
 
+### `.BlendExt(blendArray)`
+
+|Argument|Name        |Purpose                                                           |
+|--------|------------|------------------------------------------------------------------|
+|0       |`blendArray`|Array of color/alpha pairs corresponding to points on the polyline|
+
+Multi-vertex blending uses triangle-based interpolation and can look ugly with large differences in colour. Use with caution!
+
+&nbsp;
+
 ### `.Thickness(pixels)`
 
 |Argument|Name    |Purpose                |
