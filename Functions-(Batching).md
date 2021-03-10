@@ -26,7 +26,7 @@ Ends a batch started by [`CleanBatchBegin()`](Functions-(Batching)#CleanBatchBeg
 
 &nbsp;
 
-### `CleanBatchDrawVertexBuffer()`
+### `CleanBatchEndReturnVertexBuffer()`
 
 **Returns:** Integer, a vertex buffer index
 
@@ -34,13 +34,13 @@ Ends a batch started by [`CleanBatchBegin()`](Functions-(Batching)#CleanBatchBeg
 |--------|----|-------|
 |None    |    |       |
 
-Ends a batch started by [`CleanBatchBegin()`](Functions-(Batching)#CleanBatchBegin) but instead of immediately drawing the batch, this function returns a vertex buffer that you can draw yourself at a later time use [`CleanBatchDrawVertexBuffer()`](). Because this function returns a vertex buffer you will need to destroy that vertex buffer yourself when you no longer need it.
+Ends a batch started by [`CleanBatchBegin()`](Functions-(Batching)#CleanBatchBegin) but instead of immediately drawing the batch, this function returns a vertex buffer that you can draw yourself at a later time use [`CleanBatchDrawVertexBuffer()`](Functions-(Batching)#cleanbatchdrawvertexbuffer). Because this function returns a vertex buffer you will need to destroy that vertex buffer yourself when you no longer need it.
 
 &nbsp;
 
 &nbsp;
 
-### `CleanBatchEndReturnVertexBuffer()`
+### `CleanBatchDrawVertexBuffer()`
 
 **Returns:** N/A (`undefined`)
 
@@ -48,4 +48,4 @@ Ends a batch started by [`CleanBatchBegin()`](Functions-(Batching)#CleanBatchBeg
 |--------|--------------|-------------------------|
 |0       |`vertexBuffer`|Vertex buffer to be drawn|
 
-Draws a vertex buffer created by [`CleanBatchDrawVertexBuffer()`]().
+Draws a vertex buffer created by [`CleanBatchDrawVertexBuffer()`](Functions-(Batching)#cleanbatchendreturnvertexbuffer).
