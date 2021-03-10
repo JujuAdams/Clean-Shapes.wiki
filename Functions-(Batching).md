@@ -12,7 +12,7 @@ Starts a Clean Shapes batch. [Shapes](Function-Index#shapes) defined inside a ba
 
 &nbsp;
 
-### `CleanBatchEnd()`
+### `CleanBatchEndDraw()`
 
 **Returns:** N/A (`undefined`)
 
@@ -21,3 +21,31 @@ Starts a Clean Shapes batch. [Shapes](Function-Index#shapes) defined inside a ba
 |None    |    |       |
 
 Ends a batch started by [`CleanBatchBegin()`](Functions-(Batching)#CleanBatchBegin), drawing the [shapes](Function-Index#shapes) that were defined.
+
+&nbsp;
+
+&nbsp;
+
+### `CleanBatchDrawVertexBuffer()`
+
+**Returns:** Integer, a vertex buffer index
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+Ends a batch started by [`CleanBatchBegin()`](Functions-(Batching)#CleanBatchBegin) but instead of immediately drawing the batch, this function returns a vertex buffer that you can draw yourself at a later time use [`CleanBatchDrawVertexBuffer()`](). Because this function returns a vertex buffer you will need to destroy that vertex buffer yourself when you no longer need it.
+
+&nbsp;
+
+&nbsp;
+
+### `CleanBatchEndReturnVertexBuffer()`
+
+**Returns:** N/A (`undefined`)
+
+|Argument|Name          |Purpose                  |
+|--------|--------------|-------------------------|
+|0       |`vertexBuffer`|Vertex buffer to be drawn|
+
+Draws a vertex buffer created by [`CleanBatchDrawVertexBuffer()`]().
