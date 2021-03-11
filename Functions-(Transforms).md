@@ -1,11 +1,11 @@
-### `CleanTransformOriginSet(xOffset, yOffset)`
+### `CleanTransformOriginSet(x, y)`
 
 **Returns:** N/A (`undefined`)
 
-|Name     |Datatype|Purpose                              |
-|---------|--------|-------------------------------------|
-|`xOffset`|number  |x-coordinate of the origin for shapes|
-|`yOffset`|number  |y-coordinate of the origin for shapes|
+|Name|Datatype|Purpose                              |
+|----|--------|-------------------------------------|
+|`x` |number  |x-coordinate of the origin for shapes|
+|`y` |number  |y-coordinate of the origin for shapes|
 
 &nbsp;
 
