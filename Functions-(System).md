@@ -2,9 +2,9 @@
 
 **Returns:** N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 This script holds a number of macros that customise the behaviour of Clean Shapes. `__CleanConfig()` never needs to be directly called in code, but the script and the macros it contains must be present in a project for Clean Shapes to work.
 
@@ -18,9 +18,9 @@ This script holds a number of macros that customise the behaviour of Clean Shape
 
 **Returns:** N/A (`undefined`)
 
-|Argument|Name   |Purpose                                              |
-|--------|-------|-----------------------------------------------------|
-|0       |`state`|Whether to antialias shapes drawing with Clean Shapes|
+|Name   |Datatype|Purpose                                              |
+|-------|--------|-----------------------------------------------------|
+|`state`|boolean ||Whether to antialias shapes drawing with Clean Shapes|
 
 &nbsp;
 
@@ -30,6 +30,6 @@ This script holds a number of macros that customise the behaviour of Clean Shape
 
 **Returns:** Boolean, whether shapes are being drawn antialiased
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
