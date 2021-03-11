@@ -21,9 +21,9 @@ Rectangles have the following methods:
 
 **Returns:** N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
