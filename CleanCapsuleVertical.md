@@ -14,11 +14,13 @@
 
 &nbsp;
 
-Vertical capsules have the following methods:
+Capsules have the following methods:
 
 &nbsp;
 
 ### `.Draw()`
+
+**Returns:** N/A (`undefined`)
 
 |Argument|Name|Purpose|
 |--------|----|-------|
@@ -28,40 +30,58 @@ Vertical capsules have the following methods:
 
 ### `.Blend(color, alpha)`
 
-|Argument|Name   |Purpose                   |
-|--------|-------|--------------------------|
-|0       |`color`|Color of the capsule      |
-|1       |`alpha`|Alpha value of the capsule|
+**Returns:** `self`
+
+|Name   |Datatype|Purpose                 |
+|-------|--------|------------------------|
+|`color`|[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Color of the shape|
+|`alpha`|number  |Alpha value of the shape|
 
 &nbsp;
 
 ### `.Blend4(color1, alpha1, color2, alpha2, color3, alpha3, color4, alpha4)`
 
-|Argument|Name    |Purpose                         |
+**Returns:** `self`
+
+|Name    |Datatype|Purpose                         |
 |--------|--------|--------------------------------|
-|0       |`color1`|Color at the top-left corner    |
-|1       |`alpha1`|Alpha at the top-left corner    |
-|2       |`color2`|Color at the top-right corner   |
-|3       |`alpha2`|Alpha at the top-right corner   |
-|4       |`color3`|Color at the bottom-left corner |
-|5       |`alpha3`|Alpha at the bottom-left corner |
-|6       |`color4`|Color at the bottom-right corner|
-|7       |`alpha4`|Alpha at the bottom-right corner|
+|`color1`|[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Color at the top-left corner    |
+|`alpha1`|number  |Alpha at the top-left corner    |
+|`color2`|[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Color at the top-right corner   |
+|`alpha2`|number  |Alpha at the top-right corner   |
+|`color3`|[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Color at the bottom-left corner |
+|`alpha3`|number  |Alpha at the bottom-left corner |
+|`color4`|[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Color at the bottom-right corner|
+|`alpha4`|number  |Alpha at the bottom-right corner|
+
+&nbsp;
+
+### `.Rotate(angle)`
+
+**Returns:** `self`
+
+|Name   |Datatype|Purpose                                                               |
+|-------|--------|----------------------------------------------------------------------|
+|`angle`|number  |Rotation angle of the capsule, around its geometric centre, in degrees|
 
 &nbsp;
 
 ### `.Border(thickness, color, alpha)`
 
-|Argument|Name       |Purpose                       |
-|--------|-----------|------------------------------|
-|0       |`thickness`|Width of the border, in pixels|
-|1       |`color`    |Color of the border           |
-|2       |`alpha`    |Alpha of the border           |
+**Returns:** `self`
+
+|Name       |Datatype|Purpose                       |
+|-----------|--------|------------------------------|
+|`thickness`|number  |Width of the border, in pixels|
+|`color`    |[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Color of the border           |
+|`alpha`    |number  |Alpha of the border           |
 
 &nbsp;
 
 ### `.Rounding(radius)`
 
-|Argument|Name    |Purpose                                                                                             |
+**Returns:** `self`
+
+|Name    |Datatype|Purpose                                                                                             |
 |--------|--------|----------------------------------------------------------------------------------------------------|
-|0       |`radius`|Radius of the rounding on corners, in pixels. A value equal to or less than `0` removes all rounding|
+|`radius`|number  |Radius of the rounding on corners, in pixels. A value equal to or less than `0` removes all rounding|
