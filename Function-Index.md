@@ -21,5 +21,4 @@
 - [`CleanBatchBegin()`](Functions-(Batching)#clean_batch_begin)
 - [`CleanBatchEnd()`](Functions-(Batching)#clean_batch_end)
 - [`CleanBatchEndReturnVertexBuffer()`](Functions-(Batching)#cleanbatchendreturnvertexbuffer)
-- [`CleanBatchEndReturnVertexBuffer()`](Functions-(Batching)#cleanbatchendreturnvertexbuffer)
 - [`CleanBatchDrawVertexBuffer(vertexBuffer, [destroyVertexBuffer])`](Functions-(Batching)#cleanbatchdrawvertexbuffervertexbuffer-destroyvertexbuffer)
