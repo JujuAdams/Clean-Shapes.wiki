@@ -23,7 +23,7 @@
 
 &nbsp;
 
-### `CleanTransformMove(xOffset, yOffset)`
+### `CleanTransformAddMove(xOffset, yOffset)`
 
 **Returns:** N/A (`undefined`)
 
@@ -36,7 +36,7 @@
 
 &nbsp;
 
-### `CleanTransformRotate(angle)`
+### `CleanTransformAddRotate(angle)`
 
 **Returns:** N/A (`undefined`)
 
@@ -48,14 +48,27 @@
 
 &nbsp;
 
-### `CleanTransformScale(xScale, yScale)`
+### `CleanTransformAddScale(xScale, yScale)`
 
 **Returns:** N/A (`undefined`)
 
-|Name    |Datatype|Purpose                            |
-|--------|--------|-----------------------------------|
-|`xScale`|number  |Scaling factor shapes in the x-axis|
-|`yScale`|number  |Scaling factor shapes in the y-axis|
+|Name    |Datatype|Purpose                                 |
+|--------|--------|----------------------------------------|
+|`xScale`|number  |Scaling factor for shapes, in the x-axis|
+|`yScale`|number  |Scaling factor for shapes, in the y-axis|
+
+&nbsp;
+
+&nbsp;
+
+### `CleanTransformAddSkew(xFactor, yFactor)`
+
+**Returns:** N/A (`undefined`)
+
+|Name     |Datatype|Purpose                  |
+|---------|--------|-------------------------|
+|`xFactor`|number  |Skew factor in the x-axis|
+|`yFactor`|number  |Skew factor in the y-axis|
 
 &nbsp;
 
