@@ -4,6 +4,10 @@
 
 [Function Index](Function-Index)
 
+[Batching](Functions-(Batching))
+
+[Transforms](Functions-(Transforms))
+
 -----
 
 [Line](CleanLine)
@@ -21,5 +25,3 @@
 [Triangle](CleanTriangle)
 
 [Convex Polygon](CleanConvex)
-
-[Batching](Functions-(Batching))
