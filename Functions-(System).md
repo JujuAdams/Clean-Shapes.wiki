@@ -26,7 +26,7 @@ This script holds a number of macros that customise the behaviour of Clean Shape
 
 &nbsp;
 
-### `CleanAntialiasGet(pixels)`
+### `CleanAntialiasGet()`
 
 **Returns:** Boolean, whether shapes are being drawn antialiased
 
