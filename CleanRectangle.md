@@ -69,8 +69,6 @@ Rectangles have the following methods:
 
 **Returns:** `self`
 
-**Returns:** `self`
-
 |Name       |Datatype|Purpose                       |
 |-----------|--------|------------------------------|
 |`thickness`|number  |Width of the border, in pixels|
