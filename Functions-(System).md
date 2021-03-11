@@ -20,7 +20,7 @@ This script holds a number of macros that customise the behaviour of Clean Shape
 
 |Name   |Datatype|Purpose                                              |
 |-------|--------|-----------------------------------------------------|
-|`state`|boolean ||Whether to antialias shapes drawing with Clean Shapes|
+|`state`|boolean |Whether to antialias shapes drawing with Clean Shapes|
 
 &nbsp;
 
