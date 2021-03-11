@@ -2,9 +2,9 @@
 
 **Returns:** Polyline struct
 
-|Argument|Name        |Purpose                                                            |
-|--------|------------|-------------------------------------------------------------------|
-|0       |`pointArray`|Array of x/y coordinate pairs for sequential points on the polyline|
+|Name        |Datatype|Purpose                                                            |
+|------------|--------|-------------------------------------------------------------------|
+|`pointArray`|array   |Array of x/y coordinate pairs for sequential points on the polyline|
 
 **N.B.** A shape will only draw when you call the [`.Draw()`](CleanPolyline#Draw) method. Polylines tend not to cope well with very sharp angles so be careful about the geometry you're trying to draw.
 
@@ -16,26 +16,32 @@ Polylines have the following methods:
 
 ### `.Draw()`
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+**Returns:** N/A (`undefined`)
+
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
 ### `.Blend(color, alpha)`
 
-|Argument|Name   |Purpose                |
-|--------|-------|-----------------------|
-|0       |`color`|Color of the line      |
-|1       |`alpha`|Alpha value of the line|
+**Returns:** `self`
+
+|Name   |Datatype|Purpose                |
+|-------|--------|-----------------------|
+|`color`|[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Color of the line      |
+|`alpha`|number  |Alpha value of the line|
 
 &nbsp;
 
-### `.BlendExt(blendArray)`
+### `.BlendExt(array)`
 
-|Argument|Name        |Purpose                                                           |
-|--------|------------|------------------------------------------------------------------|
-|0       |`blendArray`|Array of color/alpha pairs corresponding to points on the polyline|
+**Returns:** `self`
+
+|Name   |Datatype|Purpose                                                           |
+|-------|--------|------------------------------------------------------------------|
+|`array`|array   |Array of color/alpha pairs corresponding to points on the polyline|
 
 Multi-vertex blending uses triangle-based interpolation and can look ugly with large differences in colour. Use with caution!
 
@@ -43,18 +49,22 @@ Multi-vertex blending uses triangle-based interpolation and can look ugly with l
 
 ### `.Thickness(pixels)`
 
-|Argument|Name    |Purpose                |
+**Returns:** `self`
+
+|Name    |Datatype|Purpose                |
 |--------|--------|-----------------------|
-|0       |`pixels`|Width of the line      |
+|`pixels`|number  |Width of the line      |
 
 &nbsp;
 
 ### `.Cap(startType, endType)`
 
-|Argument|Name       |Purpose                                                                                  |
-|--------|-----------|-----------------------------------------------------------------------------------------|
-|0       |`startType`|Cap type for the start of the line, either `"none"`, `"square"`, `"round"`, or `"closed"`|
-|1       |`endType`  |Cap type for the end of the line, either `"none"`, `"square"`, `"round"`, or `"closed"`  |
+**Returns:** `self`
+
+|Name       |Datatype|Purpose                                                                                  |
+|-----------|--------|-----------------------------------------------------------------------------------------|
+|`startType`|string  |Cap type for the start of the line, either `"none"`, `"square"`, `"round"`, or `"closed"`|
+|`endType`  |string  |Cap type for the end of the line, either `"none"`, `"square"`, `"round"`, `"closed"`     |
 
 If either cap type is `"closed"` then the polyline will be a closed loop with no caps.
 
@@ -62,6 +72,6 @@ If either cap type is `"closed"` then the polyline will be a closed loop with no
 
 ### `.Join(type)`
 
-|Argument|Name  |Purpose                                                                                      |
-|--------|------|---------------------------------------------------------------------------------------------|
-|0       |`type`|Join type, either `"none"`, `"miter"`, `"bevel"`, or `"round"`|
+|Name  |Datatype|Purpose                                                       |
+|------|--------|--------------------------------------------------------------|
+|`type`|string  |Join type, either `"none"`, `"miter"`, `"bevel"`, or `"round"`|
