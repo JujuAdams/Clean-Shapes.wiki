@@ -22,3 +22,12 @@
 - [`CleanBatchEnd()`](Functions-(Batching)#clean_batch_end)
 - [`CleanBatchEndReturnVertexBuffer()`](Functions-(Batching)#cleanbatchendreturnvertexbuffer)
 - [`CleanBatchDrawVertexBuffer(vertexBuffer, [destroyVertexBuffer])`](Functions-(Batching)#cleanbatchdrawvertexbuffervertexbuffer-destroyvertexbuffer)
+
+### [Transforms](Functions-(Transforms))
+
+- [`CleanTransformOriginSet(xOffset, yOffset)`](Functions-(Transforms)#cleantransformoriginsetxoffset-yoffset)
+- [`CleanTransformOriginGet()`](Functions-(Transforms)#cleantransformoriginget)
+- [`CleanTransformMove(xOffset, yOffset)`](Functions-(Transforms)#cleantransformmovexoffset-yoffset)
+- [`CleanTransformRotate(angle)`](Functions-(Transforms)#cleantransformrotateangle)
+- [`CleanTransformScale(xScale, yScale)`](Functions-(Transforms)#cleantransformscalexscale-yscale)
+- [`CleanTransformReset()`](Functions-(Transforms)#cleantransformreset)
