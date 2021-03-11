@@ -25,7 +25,7 @@
 
 ### [Transforms](Functions-(Transforms))
 
-- [`CleanTransformOriginSet(xOffset, yOffset)`](Functions-(Transforms)#cleantransformoriginsetxoffset-yoffset)
+- [`CleanTransformOriginSet(x, y)`](Functions-(Transforms)#cleantransformoriginsetx-y)
 - [`CleanTransformOriginGet()`](Functions-(Transforms)#cleantransformoriginget)
 - [`CleanTransformMove(xOffset, yOffset)`](Functions-(Transforms)#cleantransformmovexoffset-yoffset)
 - [`CleanTransformRotate(angle)`](Functions-(Transforms)#cleantransformrotateangle)
