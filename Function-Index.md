@@ -10,6 +10,7 @@
 - [`CleanPolyline(pointArray)`](CleanPolyline)
 - [`CleanCircle(x, y, radius)`](CleanCircle)
 - [`CleanRectangle(left, top, right, bottom)`](CleanRectangle)
+- [`CleanRectangleXYWH(x, y, width,height)`](CleanRectangleXYWH)
 - [`CleanCapsule(left, top, right, bottom, include)`](CleanCapsule)
 - [`CleanCapsuleVertical(left, top, right, bottom, include)`](CleanCapsuleVertical)
 - [`CleanTriangle(x1, y1, x2, y2, x3, y3)`](CleanTriangle)
@@ -19,3 +20,6 @@
 
 - [`CleanBatchBegin()`](Functions-(Batching)#clean_batch_begin)
 - [`CleanBatchEnd()`](Functions-(Batching)#clean_batch_end)
+- [`CleanBatchEndReturnVertexBuffer()`](Functions-(Batching)#cleanbatchendreturnvertexbuffer)
+- [`CleanBatchEndReturnVertexBuffer()`](Functions-(Batching)#cleanbatchendreturnvertexbuffer)
+- [`CleanBatchDrawVertexBuffer(vertexBuffer, [destroyVertexBuffer])`](Functions-(Batching)#cleanbatchdrawvertexbuffervertexbuffer-destroyvertexbuffer)
