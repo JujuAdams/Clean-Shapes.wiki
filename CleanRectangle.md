@@ -49,6 +49,14 @@ Rectangles have the following methods:
 
 &nbsp;
 
+### `.Rotate(angle)`
+
+|Name   |Datatype|Purpose                                                                 |
+|-------|--------|------------------------------------------------------------------------|
+|`angle`|number  |Rotation angle of the rectangle, around its geometric centre, in degrees|
+
+&nbsp;
+
 ### `.Border(thickness, color, alpha)`
 
 |Argument|Name       |Purpose                       |
