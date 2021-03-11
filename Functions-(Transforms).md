@@ -2,10 +2,10 @@
 
 **Returns:** N/A (`undefined`)
 
-|Name|Datatype|Purpose                              |
-|----|--------|-------------------------------------|
-|`x` |number  |x-coordinate of the origin for shapes|
-|`y` |number  |y-coordinate of the origin for shapes|
+|Name|Datatype|Purpose                                             |
+|----|--------|----------------------------------------------------|
+|`x` |number  |x-coordinate of the origin for shapes, in worldspace|
+|`y` |number  |y-coordinate of the origin for shapes, in worldspace|
 
 &nbsp;
 
