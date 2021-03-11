@@ -18,6 +18,8 @@
 
 [Rectangle](CleanRectangle)
 
+[Rectangle (XYWH)](CleanRectangleXYWH)
+
 [Capsule](CleanCapsule)
 
 [Vertical Capsule](CleanCapsuleVertical)
