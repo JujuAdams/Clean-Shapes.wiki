@@ -40,6 +40,8 @@ Rectangles have the following methods:
 
 ### `.Blend4(color1, alpha1, color2, alpha2, color3, alpha3, color4, alpha4)`
 
+**Returns:** `self`
+
 |Name    |Datatype|Purpose                         |
 |--------|--------|--------------------------------|
 |`color1`|[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Color at the top-left corner    |
@@ -55,6 +57,8 @@ Rectangles have the following methods:
 
 ### `.Rotate(angle)`
 
+**Returns:** `self`
+
 |Name   |Datatype|Purpose                                                                 |
 |-------|--------|------------------------------------------------------------------------|
 |`angle`|number  |Rotation angle of the rectangle, around its geometric centre, in degrees|
@@ -62,6 +66,8 @@ Rectangles have the following methods:
 &nbsp;
 
 ### `.Border(thickness, color, alpha)`
+
+**Returns:** `self`
 
 **Returns:** `self`
 
@@ -74,6 +80,8 @@ Rectangles have the following methods:
 &nbsp;
 
 ### `.Rounding(radius)`
+
+**Returns:** `self`
 
 |Name    |Datatype|Purpose                                                                                             |
 |--------|--------|----------------------------------------------------------------------------------------------------|
