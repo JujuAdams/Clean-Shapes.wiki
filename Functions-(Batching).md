@@ -2,9 +2,9 @@
 
 **Returns:** N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 Starts a Clean Shapes batch. [Shapes](Function-Index#shapes) defined inside a batch won't be drawn until [`CleanBatchEndDraw()`](Functions-(Batching)#CleanBatchEndDraw) is called.
 
@@ -16,9 +16,9 @@ Starts a Clean Shapes batch. [Shapes](Function-Index#shapes) defined inside a ba
 
 **Returns:** N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 Ends a batch started by [`CleanBatchBegin()`](Functions-(Batching)#CleanBatchBegin), drawing the [shapes](Function-Index#shapes) that were defined.
 
@@ -30,9 +30,9 @@ Ends a batch started by [`CleanBatchBegin()`](Functions-(Batching)#CleanBatchBeg
 
 **Returns:** Integer, a vertex buffer index
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 Ends a batch started by [`CleanBatchBegin()`](Functions-(Batching)#CleanBatchBegin) but instead of immediately drawing the batch, this function returns a vertex buffer that you can draw yourself at a later time using [`CleanBatchDrawVertexBuffer()`](Functions-(Batching)#cleanbatchdrawvertexbuffervertexbuffer-destroyvertexbuffer). Because this function returns a vertex buffer you will need to destroy that vertex buffer yourself when you no longer need it.
 
@@ -44,9 +44,9 @@ Ends a batch started by [`CleanBatchBegin()`](Functions-(Batching)#CleanBatchBeg
 
 **Returns:** N/A (`undefined`)
 
-|Argument|Name                   |Purpose                                                                   |
-|--------|-----------------------|--------------------------------------------------------------------------|
-|0       |`vertexBuffer`         |Vertex buffer to be drawn                                                 |
-|[1]     |`[destroyVertexBuffer]`|Whether to destroy the vertex buffer after it's drawn. Defaults to `false`|
+|Name                   |Datatype|Purpose                                                                   |
+|-----------------------|--------|--------------------------------------------------------------------------|
+|`vertexBuffer`         |[vertex buffer](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/primitives/primitive%20building/vertex_create_buffer.html)|Vertex buffer to be drawn                                                 |
+|`[destroyVertexBuffer]`|boolean |Whether to destroy the vertex buffer after it's drawn. Defaults to `false`|
 
 Draws a vertex buffer created by [`CleanBatchEndReturnVertexBuffer()`](Functions-(Batching)#cleanbatchendreturnvertexbuffer).
