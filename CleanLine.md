@@ -2,12 +2,12 @@
 
 **Returns:** Line struct
 
-|Argument|Name|Purpose           |
-|--------|----|------------------|
-|0       |`x1`|Start x-coordinate|
-|1       |`y1`|Start y-coordinate|
-|2       |`x2`|End x-coordinate  |
-|3       |`y2`|End y-coordinate  |
+|Name|Datatype|Purpose           |
+|----|--------|------------------|
+|`x1`|number  |Start x-coordinate|
+|`y1`|number  |Start y-coordinate|
+|`x2`|number  |End x-coordinate  |
+|`y2`|number  |End y-coordinate  |
 
 **N.B.** A shape will only draw when you call the [`.Draw()`](CleanLine#Draw) method.
 
@@ -19,43 +19,43 @@ Lines have the following methods:
 
 ### `.Draw()`
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|    |        |       |
 
 &nbsp;
 
 ### `.Blend(color, alpha)`
 
-|Argument|Name   |Purpose                |
-|--------|-------|-----------------------|
-|0       |`color`|Color of the line      |
-|1       |`alpha`|Alpha value of the line|
+|Name   |Datatype|Purpose                |
+|-------|--------|-----------------------|
+|`color`|[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Color of the line      |
+|`alpha`|number  |Alpha value of the line|
 
 &nbsp;
 
 ### `.Blend2(color1, alpha1, color2, alpha2)`
 
-|Argument|Nam e   |Purpose                             |
+|Name    |Datatype|Purpose                             |
 |--------|--------|------------------------------------|
-|0       |`color1`|Color of the start of the line      |
-|1       |`alpha1`|Alpha value of the start of the line|
-|2       |`color2`|Color of the end of the line        |
-|3       |`alpha2`|Alpha value of the end of the line  |
+|`color1`|[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Color of the start of the line      |
+|`alpha1`|number  |Alpha value of the start of the line|
+|`color2`|[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Color of the end of the line        |
+|`alpha2`|number  |Alpha value of the end of the line  |
 
 &nbsp;
 
 ### `.Thickness(pixels)`
 
-|Argument|Name    |Purpose                |
+|Name    |Datatype|Purpose                |
 |--------|--------|-----------------------|
-|0       |`pixels`|Width of the line      |
+|`pixels`|number  |Width of the line      |
 
 &nbsp;
 
 ### `.Cap(startType, endType)`
 
-|Argument|Name       |Purpose                                                                      |
-|--------|-----------|-----------------------------------------------------------------------------|
-|0       |`startType`|Cap type for the start of the line, either `"none"`, `"square"`, or `"round"`|
-|1       |`endType`  |Cap type for the end of the line, either `"none"`, `"square"`, or `"round"`  |
+|Name       |Datatype|Purpose                                                                      |
+|-----------|--------|-----------------------------------------------------------------------------|
+|`startType`|string  |Cap type for the start of the line, either `"none"`, `"square"`, or `"round"`|
+|`endType`  |string  |Cap type for the end of the line, either `"none"`, `"square"`, or `"round"`  |
