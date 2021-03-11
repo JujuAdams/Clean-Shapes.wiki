@@ -10,7 +10,7 @@
 - [`CleanPolyline(pointArray)`](CleanPolyline)
 - [`CleanCircle(x, y, radius)`](CleanCircle)
 - [`CleanRectangle(left, top, right, bottom)`](CleanRectangle)
-- [`CleanRectangleXYWH(x, y, width,height)`](CleanRectangleXYWH)
+- [`CleanRectangleXYWH(x, y, width, height)`](CleanRectangleXYWH)
 - [`CleanCapsule(left, top, right, bottom, include)`](CleanCapsule)
 - [`CleanCapsuleVertical(left, top, right, bottom, include)`](CleanCapsuleVertical)
 - [`CleanTriangle(x1, y1, x2, y2, x3, y3)`](CleanTriangle)
