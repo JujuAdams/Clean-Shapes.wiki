@@ -37,6 +37,8 @@ Convex polygons have the following methods:
 
 ### `.BlendExt(blendArray)`
 
+**Returns:** `self`
+
 |Name        |Datatype|Purpose                                                          |
 |------------|--------|-----------------------------------------------------------------|
 |`blendArray`|array   |Array of color/alpha pairs corresponding to points on the polygon|
