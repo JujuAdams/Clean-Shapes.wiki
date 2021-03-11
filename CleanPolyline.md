@@ -72,6 +72,8 @@ If either cap type is `"closed"` then the polyline will be a closed loop with no
 
 ### `.Join(type)`
 
+**Returns:** `self`
+
 |Name  |Datatype|Purpose                                                       |
 |------|--------|--------------------------------------------------------------|
 |`type`|string  |Join type, either `"none"`, `"miter"`, `"bevel"`, or `"round"`|
