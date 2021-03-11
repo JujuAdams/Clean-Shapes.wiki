@@ -19,13 +19,17 @@ Lines have the following methods:
 
 ### `.Draw()`
 
+**Returns:** N/A (`undefined`)
+
 |Name|Datatype|Purpose|
 |----|--------|-------|
-|    |        |       |
+|None|        |       |
 
 &nbsp;
 
 ### `.Blend(color, alpha)`
+
+**Returns:** `self`
 
 |Name   |Datatype|Purpose                |
 |-------|--------|-----------------------|
@@ -35,6 +39,8 @@ Lines have the following methods:
 &nbsp;
 
 ### `.Blend2(color1, alpha1, color2, alpha2)`
+
+**Returns:** `self`
 
 |Name    |Datatype|Purpose                             |
 |--------|--------|------------------------------------|
@@ -47,6 +53,8 @@ Lines have the following methods:
 
 ### `.Thickness(pixels)`
 
+**Returns:** `self`
+
 |Name    |Datatype|Purpose                |
 |--------|--------|-----------------------|
 |`pixels`|number  |Width of the line      |
@@ -54,6 +62,8 @@ Lines have the following methods:
 &nbsp;
 
 ### `.Cap(startType, endType)`
+
+**Returns:** `self`
 
 |Name       |Datatype|Purpose                                                                      |
 |-----------|--------|-----------------------------------------------------------------------------|
