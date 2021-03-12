@@ -32,4 +32,4 @@
 
 [Convex Polygon](CleanConvex)
 
-[n-gon](CleanNgon)
+[Regular n-gon](CleanNgon)
