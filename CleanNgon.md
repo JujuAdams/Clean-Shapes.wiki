@@ -46,10 +46,10 @@ N-gons have the following methods:
 
 |Name        |Datatype|Purpose                        |
 |------------|--------|-------------------------------|
-|`colorInner`|[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Inner color of the Circle      |
-|`alphaInner`|number  |Inner alpha value of the circle|
-|`colorOuter`|[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Outer color of the Circle      |
-|`alphaOuter`|number  |Outer alpha value of the circle|
+|`colorInner`|[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Inner color of the shape|
+|`alphaInner`|number  |Inner alpha value of the shape|
+|`colorOuter`|[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Outer color of the shape|
+|`alphaOuter`|number  |Outer alpha value of the shape|
 
 &nbsp;
 
