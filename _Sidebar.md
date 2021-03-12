@@ -14,12 +14,6 @@
 
 [Polyline](CleanPolyline)
 
-[Circle](CleanCircle)
-
-[Pie](CleanPie)
-
-[Ring](CleanRing)
-
 [Rectangle](CleanRectangle)
 
 [Rectangle (XYWH)](CleanRectangleXYWH)
@@ -27,6 +21,12 @@
 [Capsule](CleanCapsule)
 
 [Vertical Capsule](CleanCapsuleVertical)
+
+[Circle](CleanCircle)
+
+[Pie](CleanPie)
+
+[Ring](CleanRing)
 
 [Triangle](CleanTriangle)
 
