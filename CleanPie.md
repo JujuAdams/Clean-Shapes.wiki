@@ -1,6 +1,6 @@
 ### `CleanPie(x, y, radius)`
 
-**Returns:** Circle struct
+**Returns:** Pie struct
 
 |Name        |Datatype|Purpose                                            |
 |------------|--------|---------------------------------------------------|
