@@ -1,6 +1,6 @@
 ### `CleanRing(x, y, radius, thickness)`
 
-**Returns:** Circle struct
+**Returns:** Ring struct
 
 |Name       |Datatype|Purpose                          |
 |-----------|--------|---------------------------------|
