@@ -2,11 +2,11 @@
 
 **Returns:** Circle struct
 
-|Argument|Name    |Purpose                            |
+|Name    |Datatype|Purpose                            |
 |--------|--------|-----------------------------------|
-|0       |`x`     |x-coordinate of the circle's center|
-|1       |`y`     |y-coordinate of the circle's center|
-|2       |`radius`|Radius of the circle, in pixels    |
+|`x`     |number  |x-coordinate of the circle's center|
+|`y`     |number  |y-coordinate of the circle's center|
+|`radius`|number  |Radius of the circle, in pixels    |
 
 **N.B.** A shape will only draw when you call the [`.Draw()`](CleanCircle#Draw) method.
 
