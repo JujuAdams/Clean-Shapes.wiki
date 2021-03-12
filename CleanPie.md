@@ -1,20 +1,20 @@
-### `CleanPie(x, y, radius)`
+### `CleanSegment(x, y, radius, angleStart, angleEnd)`
 
-**Returns:** Pie struct
+**Returns:** Segment struct
 
-|Name        |Datatype|Purpose                                            |
-|------------|--------|---------------------------------------------------|
-|`x`         |number  |x-coordinate of the circle's center                |
-|`y`         |number  |y-coordinate of the circle's center                |
-|`radius`    |number  |Radius of the circle, in pixels                    |
-|`angleStart`|number  |Start angle for the visible pie segment, in degrees|
-|`angleEnd`  |number  |End angle for the visible pie segment, in degrees  |
+|Name        |Datatype|Purpose                                                       |
+|------------|--------|--------------------------------------------------------------|
+|`x`         |number  |x-coordinate of the segment's center                          |
+|`y`         |number  |y-coordinate of the segment's center                          |
+|`radius`    |number  |Radius of the segment, in pixels                              |
+|`angleStart`|number  |Start angle for the visible portion of the segment, in degrees|
+|`angleEnd`  |number  |End angle for the visible portion of the segment, in degrees  |
 
 **N.B.** A shape will only draw when you call the [`.Draw()`](CleanPie#Draw) method.
 
 &nbsp;
 
-Circles have the following methods:
+Segments have the following methods:
 
 &nbsp;
 
