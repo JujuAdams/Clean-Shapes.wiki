@@ -12,4 +12,4 @@
 
 Capsules are implemented as a wrapper for Clean Shapes' [rectangle shape](CleanRectangle). Please see the [`CleanRectangle()` documentation](CleanRectangle) for methods available to capsules
 
-**N.B.** A shape will only draw when you call the [`.Draw()`](CleanCapsule#Draw) method.
+**N.B.** A shape will only draw when you call the [`.Draw()`](CleanRectangle#Draw) method.
