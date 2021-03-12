@@ -1,6 +1,6 @@
 ### `CleanNgon(x, y, sides, radius)`
 
-**Returns:** Circle struct
+**Returns:** N-gon struct
 
 |Name    |Datatype|Purpose                                            |
 |--------|--------|---------------------------------------------------|
