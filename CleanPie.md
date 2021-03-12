@@ -10,7 +10,7 @@
 |`angleStart`|number  |Start angle for the visible portion of the segment, in degrees|
 |`angleEnd`  |number  |End angle for the visible portion of the segment, in degrees  |
 
-**N.B.** A shape will only draw when you call the [`.Draw()`](CleanPie#Draw) method.
+**N.B.** A shape will only draw when you call the [`.Draw()`](CleanSegment#Draw) method.
 
 &nbsp;
 
