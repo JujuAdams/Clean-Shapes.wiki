@@ -24,7 +24,7 @@
 
 [Circle](CleanCircle)
 
-[Pie](CleanPie)
+[Segment](CleanSegment)
 
 [Ring](CleanRing)
 
