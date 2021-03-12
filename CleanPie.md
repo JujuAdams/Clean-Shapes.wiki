@@ -61,3 +61,13 @@ Circles have the following methods:
 |`thickness`|number  |Width of the border, in pixels|
 |`color`    |[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Color of the border           |
 |`alpha`    |number  |Alpha of the border           |
+
+&nbsp;
+
+### `.Rounding(radius)`
+
+**Returns:** `self`
+
+|Name    |Datatype|Purpose                                                                                             |
+|--------|--------|----------------------------------------------------------------------------------------------------|
+|`radius`|number  |Radius of the rounding on corners, in pixels. A value equal to or less than `0` removes all rounding|
