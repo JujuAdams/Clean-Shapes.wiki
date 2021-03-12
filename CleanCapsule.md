@@ -2,13 +2,13 @@
 
 **Returns:** Capsule struct
 
-|Argument|Name     |Purpose                                |
-|--------|---------|---------------------------------------|
-|0       |`left`   |x-coordinate of the top-left corner    |
-|1       |`top`    |y-coordinate of the top-left corner    |
-|2       |`right`  |x-coordinate of the bottom-right corner|
-|3       |`bottom` |y-coordinate of the bottom-right corner|
-|4       |`include`|Set to `true` to place the rounded edge of the capsule within the given bounding box. Set to `false` to place the rounded edge outside the bounding box|
+|Name     |Datatype|Purpose                                |
+|---------|--------|---------------------------------------|
+|`left`   |number  |x-coordinate of the top-left corner    |
+|`top`    |number  |y-coordinate of the top-left corner    |
+|`right`  |number  |x-coordinate of the bottom-right corner|
+|`bottom` |number  |y-coordinate of the bottom-right corner|
+|`include`|boolean |Set to `true` to place the rounded edge of the capsule within the given bounding box. Set to `false` to place the rounded edge outside the bounding box|
 
 **N.B.** A shape will only draw when you call the [`.Draw()`](CleanCapsule#Draw) method.
 
