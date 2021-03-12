@@ -11,4 +11,4 @@
 
 Rectangles defined using this function are no different internally to the standard [rectangle shape](). Please see the [`CleanRectangle()` documentation](CleanRectangle) for available methods.
 
-**N.B.** A shape will only draw when you call the [`.Draw()`](CleanRectangleXYWH#Draw) method.
+**N.B.** A shape will only draw when you call the [`.Draw()`](CleanRectangle#Draw) method.
