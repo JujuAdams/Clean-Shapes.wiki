@@ -82,4 +82,4 @@
 |----|--------|-------|
 |None|        |       |
 
-Resets the transform for shapes.
+Resets the transform for shapes. This also reset the origin to `(0, 0)`.
