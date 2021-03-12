@@ -40,6 +40,16 @@ N-gons have the following methods:
 
 &nbsp;
 
+### `.Star(factor)`
+
+**Returns:** `self`
+
+|Name    |Datatype|Purpose                                                                                                                   |
+|--------|--------|--------------------------------------------------------------------------------------------------------------------------|
+|`factor`|number  |"Star factor", a number between `0.0` and `1.0` that describes the ratio of the outer radius of a star to its inner radius|
+
+&nbsp;
+
 ### `.Rotate(angle)`
 
 **Returns:** `self`
