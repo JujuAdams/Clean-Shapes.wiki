@@ -30,7 +30,8 @@
 
 - [`CleanTransformOriginSet(x, y)`](Functions-(Transforms)#cleantransformoriginsetx-y)
 - [`CleanTransformOriginGet()`](Functions-(Transforms)#cleantransformoriginget)
-- [`CleanTransformMove(xOffset, yOffset)`](Functions-(Transforms)#cleantransformmovexoffset-yoffset)
-- [`CleanTransformRotate(angle)`](Functions-(Transforms)#cleantransformrotateangle)
-- [`CleanTransformScale(xScale, yScale)`](Functions-(Transforms)#cleantransformscalexscale-yscale)
+- [`CleanTransformAddMove(xOffset, yOffset)`](Functions-(Transforms)#cleantransformaddmovexoffset-yoffset)
+- [`CleanTransformAddRotate(angle)`](Functions-(Transforms)#cleantransformaddrotateangle)
+- [`CleanTransformAddScale(xScale, yScale)`](Functions-(Transforms)#cleantransformaddscalexscale-yscale)
+- [`CleanTransformAddSkew(xFactor, yFactor)`](Functions-(Transforms)#cleantransformaddskewxfactor-yfactor)
 - [`CleanTransformReset()`](Functions-(Transforms)#cleantransformreset)
