@@ -1,18 +1,19 @@
-### `CleanCircle(x, y, radius)`
+### `CleanRing(x, y, radius, thickness)`
 
 **Returns:** Circle struct
 
-|Name    |Datatype|Purpose                            |
-|--------|--------|-----------------------------------|
-|`x`     |number  |x-coordinate of the circle's center|
-|`y`     |number  |y-coordinate of the circle's center|
-|`radius`|number  |Radius of the circle, in pixels    |
+|Name       |Datatype|Purpose                          |
+|-----------|--------|---------------------------------|
+|`x`        |number  |x-coordinate of the ring's center|
+|`y`        |number  |y-coordinate of the ring's center|
+|`radius`   |number  |Radius of the ring, in pixels    |
+|`thickness`|number  |Thickness of the ring, in pixels |
 
 **N.B.** A shape will only draw when you call the [`.Draw()`](CleanCircle#Draw) method.
 
 &nbsp;
 
-Circles have the following methods:
+Rings have the following methods:
 
 &nbsp;
 
