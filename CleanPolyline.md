@@ -6,7 +6,7 @@
 |------------|--------|-------------------------------------------------------------------|
 |`pointArray`|array   |Array of x/y coordinate pairs for sequential points on the polyline|
 
-**N.B.** A shape will only draw when you call the [`.Draw()`](CleanPolyline#Draw) method. Polylines tend not to cope well with very sharp angles so be careful about the geometry you're trying to draw.
+**N.B.** A shape will only draw when you call the [`.Draw()`](CleanPolyline#Draw) method. Polylines tend not to cope well with very sharp angles and very short distances so be careful about the geometry you're trying to draw.
 
 &nbsp;
 
