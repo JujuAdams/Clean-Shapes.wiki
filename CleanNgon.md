@@ -1,4 +1,4 @@
-### `CleanNgon(x, y, sides, radius)`
+### `CleanNgon(x, y, radius, sides)`
 
 **Returns:** N-gon struct
 
@@ -6,8 +6,8 @@
 |--------|--------|---------------------------------------------------|
 |`x`     |number  |x-coordinate of the n-gon's center                 |
 |`y`     |number  |y-coordinate of the n-gon's center                 |
-|`sides` |integer |Number of sides for the n-gon. Must be 3 or greater|
 |`radius`|number  |Radius of the n-gon, in pixels                     |
+|`sides` |integer |Number of sides for the n-gon. Must be 3 or greater|
 
 N-gons are drawn as regular polygons.
 
