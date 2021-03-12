@@ -10,6 +10,6 @@
 |`bottom` |number  |y-coordinate of the bottom-right corner|
 |`include`|boolean |Set to `true` to place the rounded edge of the capsule within the given bounding box. Set to `false` to place the rounded edge outside the bounding box|
 
-Vertical capsules are implemented as a wrapper for Clean Shapes' [rectangle shape](CleanRectangle). For the methods available to vertical capsules, please see the [`CleanRectangle()` documentation](CleanRectangle).
+Vertical capsules are implemented as a wrapper for Clean Shapes' [rectangle shape](CleanRectangle). Please see the [`CleanRectangle()` documentation](CleanRectangle) for methods available to vertical capsules.
 
 **N.B.** A shape will only draw when you call the [`.Draw()`](CleanRectangle#Draw) method.
