@@ -16,6 +16,10 @@
 
 [Circle](CleanCircle)
 
+[Pie](CleanPie)
+
+[Ring](CleanRing)
+
 [Rectangle](CleanRectangle)
 
 [Rectangle (XYWH)](CleanRectangleXYWH)
@@ -27,3 +31,5 @@
 [Triangle](CleanTriangle)
 
 [Convex Polygon](CleanConvex)
+
+[n-gon](CleanNgon)
