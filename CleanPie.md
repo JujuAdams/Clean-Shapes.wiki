@@ -1,14 +1,16 @@
-### `CleanCircle(x, y, radius)`
+### `CleanPie(x, y, radius)`
 
 **Returns:** Circle struct
 
-|Name    |Datatype|Purpose                            |
-|--------|--------|-----------------------------------|
-|`x`     |number  |x-coordinate of the circle's center|
-|`y`     |number  |y-coordinate of the circle's center|
-|`radius`|number  |Radius of the circle, in pixels    |
+|Name        |Datatype|Purpose                                            |
+|------------|--------|---------------------------------------------------|
+|`x`         |number  |x-coordinate of the circle's center                |
+|`y`         |number  |y-coordinate of the circle's center                |
+|`radius`    |number  |Radius of the circle, in pixels                    |
+|`angleStart`|number  |Start angle for the visible pie segment, in degrees|
+|`angleEnd`  |number  |End angle for the visible pie segment, in degrees  |
 
-**N.B.** A shape will only draw when you call the [`.Draw()`](CleanCircle#Draw) method.
+**N.B.** A shape will only draw when you call the [`.Draw()`](CleanPie#Draw) method.
 
 &nbsp;
 
