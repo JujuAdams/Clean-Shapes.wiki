@@ -63,6 +63,8 @@ N-gons have the following methods:
 |`color`    |[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Color of the border           |
 |`alpha`    |number  |Alpha of the border           |
 
+&nbsp;
+
 ### `.Rotate(angle)`
 
 **Returns:** `self`
