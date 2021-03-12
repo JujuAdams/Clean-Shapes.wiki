@@ -1,18 +1,21 @@
-### `CleanCircle(x, y, radius)`
+### `CleanNgon(x, y, sides, radius)`
 
 **Returns:** Circle struct
 
-|Argument|Name    |Purpose                            |
-|--------|--------|-----------------------------------|
-|0       |`x`     |x-coordinate of the circle's center|
-|1       |`y`     |y-coordinate of the circle's center|
-|2       |`radius`|Radius of the circle, in pixels    |
+|Name    |Datatype|Purpose                                            |
+|--------|--------|---------------------------------------------------|
+|`x`     |number  |x-coordinate of the n-gon's center                 |
+|`y`     |number  |y-coordinate of the n-gon's center                 |
+|`sides` |integer |Number of sides for the n-gon. Must be 3 or greater|
+|`radius`|number  |Radius of the n-gon, in pixels                     |
 
-**N.B.** A shape will only draw when you call the [`.Draw()`](CleanCircle#Draw) method.
+N-gons are drawn as regular polygons.
+
+**N.B.** A shape will only draw when you call the [`.Draw()`](CleanNgon#Draw) method.
 
 &nbsp;
 
-Circles have the following methods:
+N-gons have the following methods:
 
 &nbsp;
 
