@@ -69,9 +69,9 @@ N-gons have the following methods:
 
 **Returns:** `self`
 
-|Name   |Datatype|Purpose                                                                 |
-|-------|--------|------------------------------------------------------------------------|
-|`angle`|number  |Rotation angle of the rectangle, around its geometric centre, in degrees|
+|Name   |Datatype|Purpose                                                             |
+|-------|--------|--------------------------------------------------------------------|
+|`angle`|number  |Rotation angle of the shape, around its geometric centre, in degrees|
 
 &nbsp;
 
