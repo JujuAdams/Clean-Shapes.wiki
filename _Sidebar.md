@@ -14,6 +14,8 @@
 
 [Polyline](CleanPolyline)
 
+[Spline](CleanSpline)
+
 [Rectangle](CleanRectangle)
 
 [Rectangle (XYWH)](CleanRectangleXYWH)
