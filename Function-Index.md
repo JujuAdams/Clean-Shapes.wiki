@@ -8,6 +8,7 @@
 
 - [`CleanLine(x1, y1, x2, y2)`](CleanLine)
 - [`CleanPolyline(pointArray)`](CleanPolyline)
+- [`CleanSpline(controlPointArray, segments)`](CleanSpline)
 - [`CleanRectangle(left, top, right, bottom)`](CleanRectangle)
 - [`CleanRectangleXYWH(x, y, width, height)`](CleanRectangleXYWH)
 - [`CleanCapsule(left, top, right, bottom, include)`](CleanCapsule)
