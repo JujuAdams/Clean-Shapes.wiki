@@ -26,6 +26,8 @@
 
 [Circle](CleanCircle)
 
+[Ellipse](CleanEllipse)
+
 [Segment](CleanSegment)
 
 [Ring](CleanRing)
