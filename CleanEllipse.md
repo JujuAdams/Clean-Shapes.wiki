@@ -1,6 +1,6 @@
 ### `CleanEllipse(x, y, radiusX, radiusY)`
 
-**Returns:** Circle struct
+**Returns:** Ellipse struct
 
 |Name     |Datatype|Purpose                                  |
 |---------|--------|-----------------------------------------|
