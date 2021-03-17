@@ -8,6 +8,8 @@ Everything! ...apart from HTML5 due to bugs in GameMaker's JavaScript runner. Yo
 
 [Clean Shapes is released under the MIT license](https://github.com/JujuAdams/Clean-Shapes/blob/master/LICENSE). This means you can use it for whatever purpose you want, including commercial projects. It'd mean a lot to me if you'd drop my name in your credits (Juju Adams) and/or say thanks, but you're under no obligation to do so.
 
+Clean Shapes uses quite a lot of code taken from [Inigo Quilez's](https://www.iquilezles.org/) [2D SDF functions](https://www.iquilezles.org/www/articles/distfunctions2d/distfunctions2d.htm). This code has been kindly MIT licensed by Inigo, and you can find his license [here](https://github.com/JujuAdams/Clean-Shapes/blob/master/datafiles/inigo%20quilez%202d%20sdf%20license.txt).
+
 &nbsp;
 
 ### I think you're missing a useful feature and I'd like you to implement it!
