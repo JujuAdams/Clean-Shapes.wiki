@@ -2,6 +2,8 @@
 
 [FAQ](FAQ)
 
+[Shapes](Shapes)
+
 [Function Index](Function-Index)
 
 [Batching](Functions-(Batching))
