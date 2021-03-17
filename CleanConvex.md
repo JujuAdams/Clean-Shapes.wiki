@@ -1,3 +1,7 @@
+[[sampleConvex.png]]
+
+&nbsp;
+
 ### `CleanConvex(pointArray)`
 
 **Returns:** Convex polygon struct
