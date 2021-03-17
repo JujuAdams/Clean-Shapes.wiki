@@ -1,3 +1,7 @@
+[[sampleRectangle.png]]
+
+&nbsp;
+
 ### `CleanRectangleXYWH(x, y, width, height)`
 
 **Returns:** Rectangle struct
