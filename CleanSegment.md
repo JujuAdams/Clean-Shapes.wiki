@@ -1,3 +1,7 @@
+[[sampleSegment.png]]
+
+&nbsp;
+
 ### `CleanSegment(x, y, radius, angleStart, angleEnd)`
 
 **Returns:** Segment struct
