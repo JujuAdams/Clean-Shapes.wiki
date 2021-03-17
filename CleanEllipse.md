@@ -1,3 +1,7 @@
+[[sampleEllipse.png]]
+
+&nbsp;
+
 ### `CleanEllipse(x, y, radiusX, radiusY)`
 
 **Returns:** Ellipse struct
