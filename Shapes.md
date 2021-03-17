@@ -41,6 +41,12 @@
 
 &nbsp;
 
+### [`CleanEllipse(x, y, radiusX, radiusY)`](CleanEllipse)
+
+[[sampleEllipse.png]]
+
+&nbsp;
+
 ### [`CleanSegment(x, y, radius, angleStart, angleEnd)`](CleanSegment)
 
 [[sampleSegment.png]]
