@@ -1,3 +1,7 @@
+[[samplePolyline.png]]
+
+&nbsp;
+
 ### `CleanPolyline(pointArray)`
 
 **Returns:** Polyline struct

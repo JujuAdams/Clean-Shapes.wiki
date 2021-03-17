@@ -1,3 +1,7 @@
+[[sampleSpline.png]]
+
+&nbsp;
+
 ### `CleanSpline(controlPointArray, segments)`
 
 **Returns:** Polyline struct

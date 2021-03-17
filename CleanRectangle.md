@@ -1,3 +1,7 @@
+[[sampleRectangle.png]]
+
+&nbsp;
+
 ### `CleanRectangle(left, top, right, bottom)`
 
 **Returns:** Rectangle struct

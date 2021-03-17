@@ -1,3 +1,7 @@
+[[sampleNgon.png]]
+
+&nbsp;
+
 ### `CleanNgon(x, y, radius, sides)`
 
 **Returns:** N-gon struct

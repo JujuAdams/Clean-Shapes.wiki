@@ -4,7 +4,7 @@
 - [`CleanAntialiasSet(state)`](Functions-(System)#CleanAntialiasSetpixels)
 - [`CleanAntialiasGet()`](Functions-(System)#CleanAntialiasGet)
 
-### Shapes
+### [Shapes](Shapes)
 
 - [`CleanLine(x1, y1, x2, y2)`](CleanLine)
 - [`CleanPolyline(pointArray)`](CleanPolyline)
@@ -14,6 +14,7 @@
 - [`CleanCapsule(left, top, right, bottom, include)`](CleanCapsule)
 - [`CleanCapsuleVertical(left, top, right, bottom, include)`](CleanCapsuleVertical)
 - [`CleanCircle(x, y, radius)`](CleanCircle)
+- [`CleanEllipse(x, y, radiusX, radiusY)`](CleanEllipse)
 - [`CleanSegment(x, y, radius, angleStart, angleEnd)`](CleanSegment)
 - [`CleanRing(x, y, radius, thickness)`](CleanRing)
 - [`CleanTriangle(x1, y1, x2, y2, x3, y3)`](CleanTriangle)

@@ -1,3 +1,7 @@
+[[sampleRing.png]]
+
+&nbsp;
+
 ### `CleanRing(x, y, radius, thickness)`
 
 **Returns:** Ring struct

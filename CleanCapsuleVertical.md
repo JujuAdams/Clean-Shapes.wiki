@@ -1,3 +1,7 @@
+[[sampleCapsuleVertical.png]]
+
+&nbsp;
+
 ### `CleanCapsuleVertical(left, top, right, bottom, include)`
 
 **Returns:** Rectangle struct
