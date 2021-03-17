@@ -4,7 +4,7 @@
 - [`CleanAntialiasSet(state)`](Functions-(System)#CleanAntialiasSetpixels)
 - [`CleanAntialiasGet()`](Functions-(System)#CleanAntialiasGet)
 
-### Shapes
+### [Shapes](Shapes)
 
 - [`CleanLine(x1, y1, x2, y2)`](CleanLine)
 - [`CleanPolyline(pointArray)`](CleanPolyline)
