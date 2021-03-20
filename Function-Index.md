@@ -1,7 +1,7 @@
 ### [System](Functions-(System))
 
 - [`__CleanConfig()`](Functions-(System)#__CleanConfig)
-- [`CleanAntialiasSet(state)`](Functions-(System)#CleanAntialiasSetpixels)
+- [`CleanAntialiasSet(state)`](Functions-(System)#cleanantialiassetstate)
 - [`CleanAntialiasGet()`](Functions-(System)#CleanAntialiasGet)
 
 ### [Shapes](Shapes)
