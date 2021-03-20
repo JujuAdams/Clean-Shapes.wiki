@@ -18,9 +18,9 @@ This script holds a number of macros that customise the behaviour of Clean Shape
 
 **Returns:** N/A (`undefined`)
 
-|Name   |Datatype|Purpose                                              |
-|-------|--------|-----------------------------------------------------|
-|`state`|boolean |Whether to antialias shapes drawing with Clean Shapes|
+|Name   |Datatype|Purpose                                                      |
+|-------|--------|-------------------------------------------------------------|
+|`state`|boolean |Whether to enable antialiasing when drawing with Clean Shapes|
 
 &nbsp;
 
