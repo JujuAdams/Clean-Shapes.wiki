@@ -14,7 +14,7 @@
 
 &nbsp;
 
-Convex polygons have the following methods:
+Convex polygon structs have the following methods:
 
 &nbsp;
 
