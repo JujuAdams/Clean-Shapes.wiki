@@ -17,7 +17,7 @@
 
 &nbsp;
 
-Lines have the following methods:
+Lines structs have the following methods:
 
 &nbsp;
 
