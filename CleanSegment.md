@@ -18,7 +18,7 @@
 
 &nbsp;
 
-Segments have the following methods:
+Segment structs have the following methods:
 
 &nbsp;
 
