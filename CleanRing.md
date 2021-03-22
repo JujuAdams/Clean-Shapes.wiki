@@ -17,7 +17,7 @@
 
 &nbsp;
 
-Rings have the following methods:
+Ring structs have the following methods:
 
 &nbsp;
 
