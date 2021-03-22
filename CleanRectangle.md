@@ -17,7 +17,7 @@
 
 &nbsp;
 
-Rectangles have the following methods:
+Rectangle structs have the following methods:
 
 &nbsp;
 
