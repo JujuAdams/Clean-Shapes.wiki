@@ -19,7 +19,7 @@
 
 &nbsp;
 
-Triangles have the following methods:
+Triangle structs have the following methods:
 
 &nbsp;
 
