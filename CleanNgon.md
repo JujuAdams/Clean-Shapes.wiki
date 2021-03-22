@@ -19,7 +19,7 @@ N-gons are drawn as regular polygons.
 
 &nbsp;
 
-N-gons have the following methods:
+N-gon structs have the following methods:
 
 &nbsp;
 
