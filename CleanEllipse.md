@@ -17,7 +17,7 @@
 
 &nbsp;
 
-Ellipses have the following methods:
+Ellipse structs have the following methods:
 
 &nbsp;
 
