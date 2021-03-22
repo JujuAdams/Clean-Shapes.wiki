@@ -14,7 +14,7 @@
 
 &nbsp;
 
-Polylines have the following methods:
+Polyline structs have the following methods:
 
 &nbsp;
 
