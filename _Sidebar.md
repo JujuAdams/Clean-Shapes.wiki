@@ -39,3 +39,5 @@
 [Convex Polygon](CleanConvex)
 
 [Regular n-gon](CleanNgon)
+
+[Regular Star](CleanNgon)
