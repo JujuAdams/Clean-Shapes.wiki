@@ -26,7 +26,7 @@ Please make a [bug report](https://github.com/JujuAdams/Clean-Shapes/issues). Ju
 
 ### Who made Clean Shapes?
 
-Clean Shapes is built and maintained by [@jujuadams](https://twitter.com/jujuadams) who has a long history of optimising games. Juju's worked on a lot of [commercial GameMaker games](http://www.jujuadams.com/). A lot of the shader code has been adapted from [Inigo Quilez's 2D SDF function](https://www.iquilezles.org/www/articles/distfunctions2d/distfunctions2d.htm) examples.
+Clean Shapes is built and maintained by [@jujuadams](https://twitter.com/jujuadams) who has a long history of optimising games. Juju's worked on a lot of [commercial GameMaker games](http://www.jujuadams.com/). A lot of the shader code has been adapted from [Inigo Quilez's 2D SDF function](https://www.iquilezles.org/www/articles/distfunctions2d/distfunctions2d.htm) examples. Clean Shapes also contains contributions from [bakumoe](https://github.com/bakumoe).
 
 Many, many other people have contributed to GameMaker's open source community via bug reports and feature requests, too many to list here. Clean Shapes wouldn't exist without them and Juju is eternally grateful for their creativity and patience.
 
