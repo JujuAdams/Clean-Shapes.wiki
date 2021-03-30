@@ -81,6 +81,24 @@ Rectangle structs have the following methods:
 
 &nbsp;
 
+### `.Border4(thickness, color1, alpha1, color2, alpha2, color3, alpha3, color4, alpha4)`
+
+**Returns:** `self`
+
+|Name       |Datatype|Purpose                         |
+|-----------|--------|--------------------------------|
+|`thickness`|number  |Width of the border, in pixels  |
+|`color1`   |[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Color at the top-left corner    |
+|`alpha1`   |number  |Alpha at the top-left corner    |
+|`color2`   |[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Color at the top-right corner   |
+|`alpha2`   |number  |Alpha at the top-right corner   |
+|`color3`   |[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Color at the bottom-left corner |
+|`alpha3`   |number  |Alpha at the bottom-left corner |
+|`color4`   |[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Color at the bottom-right corner|
+|`alpha4`   |number  |Alpha at the bottom-right corner|
+
+&nbsp;
+
 ### `.Rounding(radius)`
 
 **Returns:** `self`
