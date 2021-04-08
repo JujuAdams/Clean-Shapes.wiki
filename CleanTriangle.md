@@ -71,6 +71,22 @@ Triangle structs have the following methods:
 
 &nbsp;
 
+### `.Border3(thickness, color1, alpha1, color2, alpha2, color3, alpha3)`
+
+**Returns:** `self`
+
+|Name       |Datatype|Purpose                         |
+|-----------|--------|--------------------------------|
+|`thickness`|number  |Width of the border, in pixels  |
+|`color1`   |[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Border color at the first corner    |
+|`alpha1`   |number  |Border alpha at the first corner    |
+|`color2`   |[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Border color at the second corner   |
+|`alpha2`   |number  |Border alpha at the second corner   |
+|`color3`   |[24-bit color](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/index.html)|Border color at the third corner |
+|`alpha3`   |number  |Border alpha at the third corner |
+
+&nbsp;
+
 ### `.Rounding(radius)`
 
 **Returns:** `self`
