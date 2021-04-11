@@ -6,7 +6,7 @@ Everything! ...apart from HTML5 due to bugs in GameMaker's JavaScript runner. Yo
 
 ### How is Clean Shapes licensed? Can I use it for commercial projects?
 
-[Clean Shapes is released under the MIT license](https://github.com/JujuAdams/Clean-Shapes/blob/master/LICENSE). This means you can use it for whatever purpose you want, including commercial projects. It'd mean a lot to me if you'd drop my name in your credits (Juju Adams) and/or say thanks, but you're under no obligation to do so.
+[Clean Shapes is released under the MIT license](https://github.com/JujuAdams/Clean-Shapes/blob/master/LICENSE). This means you can use it for whatever purpose you want, including commercial projects. It'd mean a lot to us if you'd drop our names in your credits (Juju Adams, Alice Pedersen, and @XorDev) and/or say thanks, but you're under no obligation to do so.
 
 Clean Shapes uses quite a lot of code taken from [Inigo Quilez's](https://www.iquilezles.org/) [2D SDF functions](https://www.iquilezles.org/www/articles/distfunctions2d/distfunctions2d.htm). This code has been kindly MIT licensed by Inigo, and you can find his license [here](https://github.com/JujuAdams/Clean-Shapes/blob/master/datafiles/inigo%20quilez%202d%20sdf%20license.txt).
 
