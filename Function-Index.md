@@ -23,8 +23,8 @@
 
 ### [Batching](Functions-(Batching))
 
-- [`CleanBatchBegin()`](Functions-(Batching)#clean_batch_begin)
-- [`CleanBatchEnd()`](Functions-(Batching)#clean_batch_end)
+- [`CleanBatchBegin()`](Functions-(Batching)#cleanbatchbegin)
+- [`CleanBatchEndDraw()`](Functions-(Batching)#cleanbatchenddraw)
 - [`CleanBatchEndReturnVertexBuffer()`](Functions-(Batching)#cleanbatchendreturnvertexbuffer)
 - [`CleanBatchDrawVertexBuffer(vertexBuffer, [destroyVertexBuffer])`](Functions-(Batching)#cleanbatchdrawvertexbuffervertexbuffer-destroyvertexbuffer)
 
