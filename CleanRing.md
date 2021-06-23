@@ -6,12 +6,14 @@
 
 **Returns:** Ring struct
 
-|Name       |Datatype|Purpose                          |
-|-----------|--------|---------------------------------|
-|`x`        |number  |x-coordinate of the ring's center|
-|`y`        |number  |y-coordinate of the ring's center|
-|`radius`   |number  |Radius of the ring, in pixels    |
-|`thickness`|number  |Thickness of the ring, in pixels |
+|Name         |Datatype|Purpose                                                       |
+|-------------|--------|--------------------------------------------------------------|
+|`x`          |number  |x-coordinate of the ring's center                             |
+|`y`          |number  |y-coordinate of the ring's center                             |
+|`innerRadius`|number  |Inner radius of the ring, in pixels                           |
+|`outerRadius`|number  |Outer radius of the ring, in pixels                           |
+|`angleStart` |number  |Angular position where the body of the ring starts, in degrees|
+|`angleEnd`   |number  |Angular position where the body of the ring ends, in degrees  |
 
 **N.B.** A shape will only draw when you call the [`.Draw()`](CleanCircle#Draw) method.
 
