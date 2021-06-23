@@ -2,7 +2,7 @@
 
 &nbsp;
 
-### `CleanRing(x, y, radius, thickness)`
+### `CleanRing(x, y, innerRadius, outerRadius, angleStart, angleEnd)`
 
 **Returns:** Ring struct
 
