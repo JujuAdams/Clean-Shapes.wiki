@@ -16,7 +16,7 @@
 - [`CleanCircle(x, y, radius)`](CleanCircle)
 - [`CleanEllipse(x, y, radiusX, radiusY)`](CleanEllipse)
 - [`CleanSegment(x, y, radius, angleStart, angleEnd)`](CleanSegment)
-- [`CleanRing(x, y, radius, thickness)`](CleanRing)
+- [`CleanRing(x, y, innerRadius, outerRadius, angleStart, angleEnd)`](CleanRing)
 - [`CleanTriangle(x1, y1, x2, y2, x3, y3)`](CleanTriangle)
 - [`CleanConvex(pointArray)`](CleanConvex)
 - [`CleanNgon(x, y, sides, radius)`](CleanNgon)
