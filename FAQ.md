@@ -1,6 +1,6 @@
 ### What platforms does Clean Shapes support?
 
-Everything! ...apart from HTML5 due to bugs in GameMaker's JavaScript runner. You might run into edge cases on platforms that I don't regularly test; please [report any bugs](https://github.com/JujuAdams/Clean-Shapes/issues) if and when you find them.
+Everything! ...apart from HTML5 due to certain shader functionality not being supported on the platform. You might run into edge cases on platforms that I don't regularly test; please [report any bugs](https://github.com/JujuAdams/Clean-Shapes/issues) if and when you find them.
 
 &nbsp;
 
