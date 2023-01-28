@@ -1,6 +1,6 @@
 <h1 align="center">The Clean Shapes Wiki</h1>
 
-<p align="center">v1.0.10</p>
+<p align="center">v1.1.0</p>
 
 &nbsp;
 
