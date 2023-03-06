@@ -63,12 +63,13 @@ Multi-vertex blending uses triangle-based interpolation and can look ugly with l
 
 &nbsp;
 
-### `.BorderExt(borderArray)`
+### `.BorderExt(thickness, borderArray)`
 
 **Returns:** `self`
 
 |Name         |Datatype|Purpose                                                                 |
 |-------------|--------|------------------------------------------------------------------------|
+|`thickness`  |number  |Width of the border, in pixels                                          |
 |`borderArray`|array   |Array of border color/alpha pairs corresponding to points on the polygon|
 
 &nbsp;
