@@ -1,6 +1,6 @@
 ### What platforms does Clean Shapes support?
 
-Everything! ...apart from HTML5 due to certain shader functionality not being supported on the platform. You might run into edge cases on platforms that I don't regularly test; please [report any bugs](https://github.com/JujuAdams/Clean-Shapes/issues) if and when you find them.
+Everything apart from HTML5. You might run into edge cases on platforms that I don't regularly test; please [report any bugs](https://github.com/JujuAdams/Clean-Shapes/issues) if and when you find them.
 
 &nbsp;
 
@@ -20,7 +20,7 @@ Great! Please make a [feature request](https://github.com/JujuAdams/Clean-Shapes
 
 ### I found a bug, and it both scares and mildly annoys me. What is the best way to get the problem solved?
 
-Please make a [bug report](https://github.com/JujuAdams/Clean-Shapes/issues). Juju checks GitHub every day and bug fixes usually go out a couple days after that. You can also grab me on the [Discord server](https://discord.gg/8krYCqr), but that's not a replacement for a nice clear bug report.
+Please make a [bug report](https://github.com/JujuAdams/Clean-Shapes/issues). Juju checks GitHub every day and bug fixes usually go out a couple days after that.
 
 &nbsp;
 
