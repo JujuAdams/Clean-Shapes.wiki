@@ -4,6 +4,12 @@ Everything apart from HTML5. You might run into edge cases on platforms that I d
 
 &nbsp;
 
+### Does this library support GMRT / "new runtime"?
+
+No, GMRT is not supported by this library.
+
+&nbsp;
+
 ### How is Clean Shapes licensed? Can I use it for commercial projects?
 
 [Clean Shapes is released under the MIT license](https://github.com/JujuAdams/Clean-Shapes/blob/master/LICENSE). This means you can use it for whatever purpose you want, including commercial projects. It'd mean a lot to us if you'd drop our names in your credits (Juju Adams, Alice Pedersen, and @XorDev) and/or say thanks, but you're under no obligation to do so.
