@@ -38,7 +38,7 @@ Many, many other people have contributed to GameMaker's open source community vi
 
 &nbsp;
 
-**Has AI been used to make this library?**
+### Has AI been used to make this library?
 
 This library was made with human hands. No generative AI models have been used to make this library.
 
