@@ -1,4 +1,4 @@
-<h1 align="center">The Clean Shapes Wiki</h1>
+<h1 align="center">Clean Shapes</h1>
 
 <p align="center">v2.0.0</p>
 
